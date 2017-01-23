@@ -1,3 +1,5 @@
+Sign up for the [class mailing list](https://groups.google.com/a/itp.nyu.edu/forum/#!forum/natureofcode). If you would like to join the "coding train" slack group where I have a #natureofcode channel, let me know via e-mail. 
+
 ## Review + Preview
    * Chapter 1 book, videos, and/or examples
    * Brain teaser for Chapter 1: Can you think of 3 different ways to use `noise()` or `randomGaussian()` to affect the movement of the Random Walker?
