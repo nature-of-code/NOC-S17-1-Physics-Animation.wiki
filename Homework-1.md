@@ -1,5 +1,6 @@
 1. Sign up for the [class mailing list](https://groups.google.com/a/itp.nyu.edu/forum/#!forum/natureofcode). 
 2. If you would like to join the "coding train" slack group where I have a #natureofcode channel, let me know via e-mail. 
+3. I will send you an invite to the class google drive.
 
 ## Review + Preview
    * Chapter 1 book, videos, and/or examples
