@@ -27,7 +27,7 @@
 
 ### Directions
    * Document your work on the web and link to it below.  
-   * If you are using Processing or some other offline tool, add a <b>copy</b> of your work to our shared Google Drive folder.
+   * If you are using Processing or some other offline tool, add a <b>copy</b> of your work to our shared Google Drive folder.  If you are using the [p5.js web editor](alpha.editor.p5js.org) or other online editor like [codepen](http://codepen.io/), you do not need to share your code this way.
    * Try to post by the evening before class if at all possible.
 
 ### Post your work - Tuesday Section!
