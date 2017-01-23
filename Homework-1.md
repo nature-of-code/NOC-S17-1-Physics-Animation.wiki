@@ -3,13 +3,13 @@
 3. I will send you an invite to the class google drive.
 
 ## Review + Preview
-* Chapter 1 materials
+Chapter 1 materials
     * [Nature of Code Introduction](http://natureofcode.com/book/introduction/)
     * [Videos I.1 - I.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6YVljJvFRCyRM6mmF5wMPeE)
     * [Perlin Noise playlist](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bgPNQAdxQZpJuJCjeOr7VD)
     * [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/introduction)
     * [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/introduction)
-* Chapter 2 materials
+Chapter 2 materials
     * [Nature of Code Chapter 1](http://natureofcode.com/book/chapter-1-vectors/)
     * [Videos 1.1 - 1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZwSmtE13iJBcoI-r4y7iEc)
     * [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp1_vectors)
