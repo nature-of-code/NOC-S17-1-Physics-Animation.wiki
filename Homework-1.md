@@ -3,12 +3,23 @@
 3. I will send you an invite to the class google drive.
 
 ## Review + Preview
-   * Chapter 1 book, videos, and/or examples
-   * Brain teaser for Chapter 1: Can you think of 3 different ways to use `noise()` or `randomGaussian()` to affect the movement of the Random Walker?
-   * Chapter 2 book, videos, and/or examples
-   * Brain teaser for Chapter 2: Take one of the <b>motion101_acceleration</b> examples in the Chapter 1, can you draw a vector diagram that represents all of the vector math that’s happening in 1 frame of animation ?
+* Chapter 1 materials
+    * [Nature of Code Introduction](http://natureofcode.com/book/introduction/)
+    * [Videos I.1 - I.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6YVljJvFRCyRM6mmF5wMPeE)
+    * [Perlin Noise playlist](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bgPNQAdxQZpJuJCjeOr7VD)
+    * [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/introduction)
+    * [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/introduction)
+* Chapter 2 materials
+    * [Nature of Code Chapter 1](http://natureofcode.com/book/chapter-1-vectors/)
+    * [Videos 1.1 - 1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZwSmtE13iJBcoI-r4y7iEc)
+    * [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp1_vectors)
+    * [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp01_vectors)
 
-## Ideas / Suggestions
+## Exercise "brain teasers"
+* Chapter 1: Can you think of 3 different ways to use `noise()` or `randomGaussian()` to affect the movement of the Random Walker?
+* Chapter 2: Take one of the <b>motion101_acceleration</b> examples in the Chapter 1, can you draw a vector diagram that represents all of the vector math that’s happening in 1 frame of animation?
+
+## Creative Assignment Ideas / Suggestions
 1. Develop a program that experiments with motion.
    * Create a random walker with dynamic probabilities.  For example, can you give it a 50% chance of moving in the direction of the mouse?
    * Gaussian random walk is defined as one in which the step size (how far the object moves in a given direction) is generated with a normal distribution.  Implement this variation of our random walk.
