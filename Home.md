@@ -4,4 +4,4 @@ Welcome to the NOC-S17-1-Physics-Animation wiki!
 * [Week 1](https://github.com/shiffman/NOC-S17-1-Physics-Animation/wiki/Homework-1)
 
 # Other
-* [Related reference projects and inspiration]()
+* [Related and Past Projects](https://github.com/shiffman/NOC-S17-1-Physics-Animation/wiki/Related-and-Past-Projects)
