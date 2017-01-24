@@ -2,6 +2,9 @@
 2. If you would like to join the "coding train" slack group where I have a #natureofcode channel, let me know via e-mail. 
 3. I will send you an invite to the class google drive.
 
+## In class examples
+* [Tues numbers stuff](http://alpha.editor.p5js.org/natureofcode/sketches/S1r32gBwg)
+
 ## Review + Preview
 * Chapter 1 materials
     * [Nature of Code Introduction](http://natureofcode.com/book/introduction/)
