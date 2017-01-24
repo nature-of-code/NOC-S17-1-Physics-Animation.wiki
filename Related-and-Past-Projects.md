@@ -17,6 +17,7 @@
 * [TRON Fireworks, Josh Nimoy + GMunk](http://work.gmunk.com/TRON-Fireworks)
 * [Particle Dreams by Karl Sims](http://www.karlsims.com/particle-dreams.html)
 * [Scrollables by Filippo Vanucci NOC 2010](https://vimeo.com/11482851)
+* [AV's Particle Equalizer NOC 2015](https://www.kimsehyun.kr/#035)
 
 ### Physics Libraries
 * [Blah blah blobby by Marcela Godoy, Eunyoung Kang NOC 2012](http://godoymarcela.com/blah-blah-blobby#&panel1-1)
