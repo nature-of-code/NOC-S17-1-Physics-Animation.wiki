@@ -25,7 +25,7 @@
 
 ### Steering (Autonomous Agents, Complexity)
 * [Math Tank by Katie Adee NOC 2013](https://vimeo.com/84902450)
-* [Creatures by Paul May NOC 2012](http://www.paulmay.org/blog/nature-of-code-creatures/)
+* [Creatures by Paul May NOC 2012](http://www.paulmay.org/blog/nature-of-code-creatures)
 * [Eat/Mate/Die by Sam Lavigne, ICM 2013](http://lav.io/2013/10/simulation-eatmatedie/)
 * [Nightlifter for XBox by Nick Santaniello NOC 2012](http://nicksantan.com/blog/2012/05/xbox_foray/)
 * [Belly Full of Eels by Molly Schwartz NOC 2010](http://www.phlea.tv/molly_blogolly/?p=462)
