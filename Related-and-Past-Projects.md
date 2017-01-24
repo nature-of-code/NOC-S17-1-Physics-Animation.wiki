@@ -14,7 +14,6 @@
 * [Genesis Effect from Star TreK II: Wrath of Khan](http://www.youtube.com/watch?v=QXbWCrzWJo4)
 * ["Particle Systems—A Technique for Modeling a Class of Fuzzy Objects." William T. Reeves](http://dl.acm.org/citation.cfm?id=357320)
 * [TRON Fireworks, Josh Nimoy + GMunk](http://work.gmunk.com/TRON-Fireworks)
-* [Patterns in Pixel Movement Mark Breneman (NOC 2012](http://www.markbreneman.com/blog1/2012/05/10/nature-of-code-final-patterns-in-pixel-movement/)
 * [Particle Dreams by Karl Sims](http://www.karlsims.com/particle-dreams.html)
 * [Scrollables by Filippo Vanucci NOC 2010](https://vimeo.com/11482851)
 
