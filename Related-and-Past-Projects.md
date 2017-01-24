@@ -18,7 +18,7 @@
 * [Scrollables by Filippo Vanucci NOC 2010](https://vimeo.com/11482851)
 
 ### Physics Libraries
-* [Blah blah blobby Marcela Godoy Eunyoung Kang NOC 2012](http://www.ameliechucky.cl/blah-blah-blobby)
+* [Blah blah blobby by Marcela Godoy, Eunyoung Kang NOC 2012](http://godoymarcela.com/blah-blah-blobby#&panel1-1)
 * [Jellies by Cedric Kieffer and Ricardo Sanchez](https://vimeo.com/9090403)
 * [Up by Ji Hyun Lee](http://itp.nyu.edu/~jhl589/myblog/portfolio/up/)
 * [NeoGeo Marina Zurkow Daniel Shiffman](https://vimeo.com/37383446)
