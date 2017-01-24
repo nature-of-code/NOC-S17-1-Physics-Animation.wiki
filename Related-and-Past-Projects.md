@@ -11,6 +11,7 @@
 * [Memo Akten's Simple Harmonic Motion](http://www.memo.tv/simple-harmonic-motion/)
 
 ### Particle Systems
+* [Camille Utterback's work](http://camilleutterback.com/) (could really fit under multiple categories here)
 * [PixelPyros](http://seb.ly/work/pixelpyros/)
 * [Genesis Effect from Star TreK II: Wrath of Khan](http://www.youtube.com/watch?v=QXbWCrzWJo4)
 * ["Particle Systems—A Technique for Modeling a Class of Fuzzy Objects." William T. Reeves](http://dl.acm.org/citation.cfm?id=357320)
