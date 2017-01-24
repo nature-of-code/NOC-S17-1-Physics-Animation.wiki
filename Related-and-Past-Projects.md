@@ -1,5 +1,5 @@
 ###  Forces
-* [Robert Hodgin's Eyeo 2012 work](http://roberthodgin.com/eyeo-2012/)
+* [Robert Hodgin's Eyeo 2012 work](http://roberthodgin.com/eyeo-2012/) (Also see [Phil Guo's 2016 NOC Final](http://philguo.com/blog/2016/one-moment-one-world/)
 * [Robert Hodgin's Magnetosphere 1](https://vimeo.com/135858)
 * [Mark Stock](http://markjstock.com/)
 * [Emily Webster ‘The Abscissa Cycle’ NOC 2012](http://emilywebster.com/abscissa/)
