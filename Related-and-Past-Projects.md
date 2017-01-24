@@ -6,7 +6,7 @@
 * [Mud Tub by Tom Gerhardt NOC 2009](http://tomgerhardt.com/mudtub/)
 
 ### Oscillation
-* [Mimi Yin and Guang Zhu 'Beluga'](https://vimeo.com/47124314) | [Guangless](https://whimsicalbeings.squarespace.com/art#/geometry-energize/)
+* [Mimi Yin and Guang Zhu 'Beluga'](https://vimeo.com/47124314) | [Guangless](http://guangless.com/)
 * [Memo Akten's Simple Harmonic Motion](http://www.memo.tv/simple-harmonic-motion/)
 
 ### Particle Systems
