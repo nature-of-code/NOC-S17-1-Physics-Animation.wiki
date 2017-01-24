@@ -1,3 +1,6 @@
+### Random, Noise, and Probability
+* [Katie Rose Pipkin](http://katierosepipkin.com/) -- see various "bots"
+
 ###  Forces
 * [Robert Hodgin's Eyeo 2012 work](http://roberthodgin.com/eyeo-2012/) (Also see [Phil Guo's 2016 NOC Final](http://philguo.com/blog/2016/one-moment-one-world/)
 * [Robert Hodgin's Magnetosphere 1](https://vimeo.com/135858)
