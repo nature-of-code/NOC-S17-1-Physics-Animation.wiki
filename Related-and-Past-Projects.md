@@ -28,6 +28,6 @@
 * [Creatures by Paul May NOC 2012](http://www.paulmay.org/blog/nature-of-code-creatures)
 * [Eat/Mate/Die by Sam Lavigne, ICM 2013](http://lav.io/2013/10/simulation-eatmatedie/)
 * [Nightlifter for XBox by Nick Santaniello NOC 2012](http://nicksantan.com/blog/2012/05/xbox_foray/)
-* [Belly Full of Eels by Molly Schwartz NOC 2010](http://www.phlea.tv/molly_blogolly/?p=462)
 * [The Nature of Overfishing by Sam Slover, NOC 2013](http://samslover.com/aquarium/)
 * [Light Forest by Maria Paula Saba - p5.js](http://www.mariapaulasaba.com/lightforest/)
+* Belly Full of Eels by Molly Schwartz NOC 2010 -- can't find the link!
