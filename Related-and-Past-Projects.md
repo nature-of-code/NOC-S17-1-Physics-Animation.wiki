@@ -4,6 +4,7 @@
 * [Mark Stock](http://markjstock.com/)
 * [Emily Webster ‘The Abscissa Cycle’ NOC 2012](http://emilywebster.com/abscissa/)
 * [Mud Tub by Tom Gerhardt NOC 2009](http://tomgerhardt.com/mudtub/)
+* [Laws of Attraction by Wipawe NOC 2016](http://www.neon-sense.com/2016/04/27/nature-of-code-final/)
 
 ### Oscillation
 * [Mimi Yin and Guang Zhu 'Beluga'](https://vimeo.com/47124314) | [Guangless](http://guangless.com/)
