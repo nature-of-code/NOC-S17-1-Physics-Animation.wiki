@@ -3,7 +3,8 @@
 3. I will send you an invite to the class google drive.
 
 ## In class examples
-* [Tues numbers stuff](http://alpha.editor.p5js.org/natureofcode/sketches/S1r32gBwg)
+* [Tues in class example](http://alpha.editor.p5js.org/natureofcode/sketches/S1r32gBwg)
+* [Wed in class example](http://alpha.editor.p5js.org/natureofcode/sketches/SkPYM8Uwl)
 
 ## Review + Preview
 * Chapter 1 materials
