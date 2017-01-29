@@ -68,5 +68,19 @@
 * Zhuoxi -
 
 ### Post your work - Wednesday Section!
-
-
+* Alex -
+* Anne -
+* Corbin -
+* Daniel -
+* Ella -
+* Grau -
+* Jinhee -
+* Diana -
+* Manning -
+* Miao -
+* Pan -
+* Paula -
+* Steven -
+* Mint -
+* Xinyu -
+* Tong -
