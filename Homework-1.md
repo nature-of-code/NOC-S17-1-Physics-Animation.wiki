@@ -1,6 +1,6 @@
 1. Sign up for the [class mailing list](https://groups.google.com/a/itp.nyu.edu/forum/#!forum/natureofcode). 
 2. If you would like to join the "coding train" slack group where I have a #natureofcode channel, let me know via e-mail. 
-3. I will send you an invite to the class google drive.
+3. You should have received an invite to the [Google Drive](https://drive.google.com/open?id=0By7ZpDBHBRssaVRKNDF3ZnNoZ0k).
 
 ## In class examples
 * [Tues in class example](http://alpha.editor.p5js.org/natureofcode/sketches/S1r32gBwg)
@@ -42,10 +42,26 @@
 
 ### Directions
    * Document your work on the web and link to it below.  
-   * If you are using Processing or some other offline tool, add a <b>copy</b> of your work to our shared Google Drive folder.  If you are using the [p5.js web editor](alpha.editor.p5js.org) or other online editor like [codepen](http://codepen.io/), you do not need to share your code this way.
+   * If you are using Processing or some other offline tool, add a <b>copy</b> of your work to [our shared Google Drive folder](https://drive.google.com/open?id=0By7ZpDBHBRssaVRKNDF3ZnNoZ0k).  If you are using the [p5.js web editor](alpha.editor.p5js.org) or other online editor like [codepen](http://codepen.io/), you do not need to share your code this way.
    * Try to post by the evening before class if at all possible.
 
 ### Post your work - Tuesday Section!
+* Aaron
+* Daniella
+* Danni
+* Dong
+* Ji Young
+* Kritchaya
+* Pilar
+* Nicola
+* Oriana
+* Paula
+* Seunghwan
+* Tiri
+* Utsav
+* Yun
+* Yuqiao
+* Zhuoxi
 
 ### Post your work - Wednesday Section!
 
