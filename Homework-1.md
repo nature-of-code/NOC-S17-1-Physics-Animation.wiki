@@ -46,22 +46,22 @@
    * Try to post by the evening before class if at all possible.
 
 ### Post your work - Tuesday Section!
-* Aaron
-* Daniella
-* Danni
-* Dong
-* Ji Young
-* Kritchaya
-* Pilar
-* Nicola
-* Oriana
-* Paula
-* Seunghwan
-* Tiri
-* Utsav
-* Yun
-* Yuqiao
-* Zhuoxi
+* Aaron -
+* Daniella -
+* Danni -
+* Dong -
+* Ji Young -
+* Kritchaya -
+* Pilar -
+* Nicola -
+* Oriana -
+* Paula -
+* Seunghwan -
+* Tiri -
+* Utsav -
+* Yun -
+* Yuqiao -
+* Zhuoxi -
 
 ### Post your work - Wednesday Section!
 
