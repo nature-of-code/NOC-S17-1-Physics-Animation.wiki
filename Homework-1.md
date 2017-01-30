@@ -66,6 +66,7 @@
 * Yun -
 * Yuqiao -
 * Zhuoxi -
+* Jade -
 
 ### Post your work - Wednesday Section!
 * Alex -
