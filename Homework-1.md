@@ -80,7 +80,7 @@
 * Miao -
 * Pan -
 * Paula -
-* Steven -
+* Steven - [Homework 1](http://stevenraysimon.com/itp/natureCode.html)
 * Mint -
 * Xinyu -
 * Tong -
