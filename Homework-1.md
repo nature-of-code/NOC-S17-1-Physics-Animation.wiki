@@ -72,7 +72,7 @@
 * Jade -
 
 ### Post your work - Wednesday Section!
-* Alex -
+* Alex - [That's So Random](http://www.alexfast.net/category/nature-of-code/)
 * Anne -
 * Corbin -
 * Daniel -
