@@ -54,7 +54,7 @@
 * Daniella -
 * Danni -
 * Dong Chan - [Random Mosaic](https://alpha.editor.p5js.org/full/B1kvASpPl) - [Code](https://alpha.editor.p5js.org/doulcks/sketches/B1kvASpPl)
-* Ji Young -
+* Ji Young -[drop, stain] (https://alpha.editor.p5js.org/full/S18wxdaDe)
 * Kritchaya -
 * Pilar -
 * Nicola -
