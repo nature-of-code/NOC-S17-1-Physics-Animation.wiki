@@ -66,7 +66,7 @@
 * Oriana -
 * Paula -
 * Seunghwan -
-* Tiri -[random line](http://xxx.tiri.xxx/nature-of-code-week1-random-line/)[random line](https://alpha.editor.p5js.org/Tiri/sketches/SJ9BdZRvl)
+* Tiri -[random line](http://xxx.tiri.xxx/nature-of-code-week1-random-line/) - [random line](https://alpha.editor.p5js.org/Tiri/sketches/SJ9BdZRvl)
 * Utsav -
 * Yun - [3D RandomWalker] (http://seetheunseen.xyz/natureofcode/week1/lines_drawing.html), [Source Code] (https://codepen.io/YUNNN/pen/EZoMqE?editors=0010) - Animation is not showing
 * Yuqiao -
