@@ -63,7 +63,7 @@
 * Seunghwan -
 * Tiri -
 * Utsav -
-* Yun - [3D RandomWalk] (http://seetheunseen.xyz/natureofcode/week1/lines_drawing.html) - Still Updating
+* Yun - [3D RandomWalk] (http://seetheunseen.xyz/natureofcode/week1/lines_drawing.html) - Still Updating, [Source Code] (https://codepen.io/YUNNN/pen/EZoMqE?editors=0010) - Animation is not showing
 * Yuqiao -
 * Zhuoxi -
 * Jade -
