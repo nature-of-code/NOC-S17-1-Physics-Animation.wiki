@@ -61,7 +61,7 @@
 * Dong Chan - [Random Mosaic](https://alpha.editor.p5js.org/full/B1kvASpPl) - [Code](https://alpha.editor.p5js.org/doulcks/sketches/B1kvASpPl)
 * Ji Young -[drop, stain] (https://alpha.editor.p5js.org/full/S18wxdaDe)
 * Kritchaya -
-* Pilar -
+* Pilar -[Firefly lovers] (http://itp.pilargomezruiz.com/2017/01/31/w1-firefly-lovers/)
 * Nicola -
 * Oriana -
 * Paula -
