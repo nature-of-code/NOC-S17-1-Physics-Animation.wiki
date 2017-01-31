@@ -47,7 +47,7 @@
    * Add any questions below:
 
 ### Questions
-* add your question here -Dan
+* Is there any other way to clear an image without using "clear();"? I.E. Can I clear an image while still having my walker appear on the screen? 
 
 ### Post your work - Tuesday Section!
 * Aaron -
