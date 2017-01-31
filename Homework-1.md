@@ -51,8 +51,8 @@
    * an answer will appear here
 * Is there any other way to clear an image without using "clear();"? I.E. Can I clear an image while still having my walker appear on the screen? 
    * For the walker answer to this is `createGraphics()` or storing all the points in an array, I'll discuss more in class! - Dan
-
 * how can I export my homework in Processing as video to upload to my blog (sorry if it's a very basic question!) -- Pilar
+   * Screen capture or see this video! https://www.youtube.com/watch?v=G2hI9XL6oyk
 
 ### Post your work - Tuesday Section!
 * Aaron -
