@@ -53,7 +53,7 @@
 * Aaron -
 * Daniella -
 * Danni -
-* Dong -
+* Dong Chan - [Random Mosaic](https://alpha.editor.p5js.org/full/B1kvASpPl) - [Code](https://alpha.editor.p5js.org/doulcks/sketches/B1kvASpPl)
 * Ji Young -
 * Kritchaya -
 * Pilar -
