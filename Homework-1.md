@@ -68,7 +68,7 @@
 * Seunghwan -
 * Tiri -
 * Utsav -
-* Yun - [3D RandomWalk] (http://seetheunseen.xyz/natureofcode/week1/lines_drawing.html), [Source Code] (https://codepen.io/YUNNN/pen/EZoMqE?editors=0010) - Animation is not showing
+* Yun - [3D RandomWalker] (http://seetheunseen.xyz/natureofcode/week1/lines_drawing.html), [Source Code] (https://codepen.io/YUNNN/pen/EZoMqE?editors=0010) - Animation is not showing
 * Yuqiao -
 * Zhuoxi -
 * Jade - [Flung out of space] (http://alpha.editor.p5js.org/full/Syuhw5awl), [Code] (http://alpha.editor.p5js.org/Jade/sketches/Syuhw5awl)
