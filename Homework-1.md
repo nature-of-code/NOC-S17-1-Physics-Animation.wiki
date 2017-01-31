@@ -63,7 +63,7 @@
 * Seunghwan -
 * Tiri -
 * Utsav -
-* Yun -
+* Yun - [3D RandomWalk] (http://seetheunseen.xyz/natureofcode/week1/lines_drawing.html) - Still Updating
 * Yuqiao -
 * Zhuoxi -
 * Jade -
