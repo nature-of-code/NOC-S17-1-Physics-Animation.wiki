@@ -67,7 +67,7 @@
 * Manning -
 * Miao -[recreate spiked ball](http://alpha.editor.p5js.org/miaotian/sketches/HkyamkyOx)
 * Pan -[random walker](https://alpha.editor.p5js.org/full/HkBRI1k_x) and[blog](http://www.panpanstudio.com/2017/02/01/week-1-random-walker/)
-* Paula - Images walking (https://alpha.editor.p5js.org/paulaleonvendagar/sketches/HJUW-e1dg)
+* Paula - Images walking [http://www.paulaleonvendagar.com/2017/02/01/just-testing-with-images-that-walk/] (https://alpha.editor.p5js.org/paulaleonvendagar/sketches/HJUW-e1dg)
 * Steven - [Homework 1](http://stevenraysimon.com/itp/natureCode.html)
 * Mint -
 * Xinyu (Shelley) -[random walker](http://www.shelleyhu.com/2017/02/01/week-1-random-walker/) and [literally random walker](https://vimeo.com/201361789)
