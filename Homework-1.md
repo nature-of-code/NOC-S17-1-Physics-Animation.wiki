@@ -66,7 +66,7 @@
 * Diana -
 * Manning -
 * Miao -[recreate spiked ball](http://alpha.editor.p5js.org/miaotian/sketches/HkyamkyOx)
-* Pan -
+* Pan -[random walker](https://alpha.editor.p5js.org/full/HkBRI1k_x)
 * Paula -
 * Steven - [Homework 1](http://stevenraysimon.com/itp/natureCode.html)
 * Mint -
