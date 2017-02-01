@@ -71,7 +71,7 @@
 * Steven - [Homework 1](http://stevenraysimon.com/itp/natureCode.html)
 * Mint -
 * Xinyu -
-* Tong - [Random Circle (google drive)](https://drive.google.com/drive/folders/0B_wjjKDFNiwFdllCY0FzaDlfUHc) 
+* Tong - [Random Circle (google drive)](https://drive.google.com/drive/folders/0B_wjjKDFNiwFdllCY0FzaDlfUHc) and [Post Here](http://www.xitongxu.com/2017/02/01/random-circle/) 
 
 ### Post your work - Tuesday Section!
 * Aaron -
