@@ -1,6 +1,16 @@
-# In progress!  Check back Tuesday afternoon.
+## Review
+* Chapter 2 materials
+  * [Nature of Code Chapter 2](http://natureofcode.com/book/chapter-2-forces/)
+  * [Videos 2.1 - 2.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZRrqLcQ5BkBKmBLiGD8n4O)
+  * [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp02_forces)
+  * [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp02_forces)
+* You might preview some of the Chapter 3 and 4 book and videos after you finish your assignment.
 
-Choose one or create your own.
+## In-class Examples
+* [Tues Particle Physics](http://alpha.editor.p5js.org/natureofcode/sketches/Sy-fhmRwx)
+* [Tues Particle Attraction](http://alpha.editor.p5js.org/natureofcode/sketches/SyFkDVCwx)
+
+## Assignment: Choose one or create your own.
 * Rework your motion sketch from week 1 using vectors (`PVector` in Processing, `p5.Vector` in p5).  Try incorporating the concept of _forces_ into the environment by affecting _only_ the acceleration.   Create a formula for calculating a dynamic acceleration, one that changes over time based on any number of factors.  What happens if you make more than one object via an array.
 * Using forces, simulate a helium-filled balloon floating upward (and bouncing off the top of a window).  Can you add a wind force which changes over time, perhaps according to Perlin noise?
 * Create an example where instead of objects bouncing off the edge of the wall, an invisible force pushes back on the objects to keep them in the window.  Can you weight the force according to how far the object is from an edge, i.e. the closer it is, the stronger the force?   
