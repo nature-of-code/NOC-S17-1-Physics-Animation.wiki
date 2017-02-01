@@ -70,7 +70,7 @@
 * Paula -
 * Steven - [Homework 1](http://stevenraysimon.com/itp/natureCode.html)
 * Mint -
-* Xinyu (shelley) -[random walker](http://www.shelleyhu.com/2017/02/01/week-1-random-walker/) and [literally random walker](https://vimeo.com/201361789)
+* Xinyu (Shelley) -[random walker](http://www.shelleyhu.com/2017/02/01/week-1-random-walker/) and [literally random walker](https://vimeo.com/201361789)
 * Tong - [Random Circle (google drive)](https://drive.google.com/drive/folders/0B_wjjKDFNiwFdllCY0FzaDlfUHc) and [Post Here](http://www.xitongxu.com/2017/02/01/random-circle/) 
 
 ### Post your work - Tuesday Section!
