@@ -65,7 +65,7 @@
 * Jinhee -
 * Diana -
 * Manning -
-* Miao -
+* Miao -[recreate spiked ball](http://alpha.editor.p5js.org/miaotian/sketches/HkyamkyOx)
 * Pan -
 * Paula -
 * Steven - [Homework 1](http://stevenraysimon.com/itp/natureCode.html)
