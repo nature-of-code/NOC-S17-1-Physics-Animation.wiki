@@ -54,24 +54,6 @@
 * how can I export my homework in Processing as video to upload to my blog (sorry if it's a very basic question!) -- Pilar
    * Screen capture or see this video! https://www.youtube.com/watch?v=G2hI9XL6oyk
 
-### Post your work - Tuesday Section!
-* Aaron -
-* Daniella - (http://www.0oda.com/a-certain-chance/)
-* Danni - (https://alpha.editor.p5js.org/dannihuang/sketches/SJ5ob10Px)
-* Dong Chan - [Random Mosaic](https://alpha.editor.p5js.org/full/B1kvASpPl) - [Code](https://alpha.editor.p5js.org/doulcks/sketches/B1kvASpPl)
-* Ji Young -[drop, stain] (https://alpha.editor.p5js.org/full/S18wxdaDe)
-* Kritchaya -
-* Pilar -[Firefly lovers] (http://itp.pilargomezruiz.com/2017/01/31/w1-firefly-lovers/)
-* Nicola -
-* Oriana - (https://alpha.editor.p5js.org/Oriana/sketches/rkTHLQADe)
-* Paula -
-* Seunghwan -
-* Tiri -[noisy line](http://xxx.tiri.xxx/nature-of-code-week1-noisy-line/) - [noisy line](https://alpha.editor.p5js.org/Tiri/sketches/rkaRgWAwe)
-* Utsav -
-* Yun - [3D RandomWalker] (http://seetheunseen.xyz/natureofcode/week1/lines_drawing.html), [Source Code] (https://codepen.io/YUNNN/pen/EZoMqE?editors=0010) - Animation is not showing
-* Yuqiao -[cross](https://alpha.editor.p5js.org/YuqiaoQin/sketches/BJO0V9awe)
-* Zhuoxi -
-* Jade - [Flung out of space] (http://alpha.editor.p5js.org/full/Syuhw5awl), [Code] (http://alpha.editor.p5js.org/Jade/sketches/Syuhw5awl)
 
 ### Post your work - Wednesday Section!
 * Alex - [That's So Random](http://www.alexfast.net/category/nature-of-code/)
@@ -90,3 +72,22 @@
 * Mint -
 * Xinyu -
 * Tong -
+
+### Post your work - Tuesday Section!
+* Aaron -
+* Daniella - (http://www.0oda.com/a-certain-chance/)
+* Danni - (https://alpha.editor.p5js.org/dannihuang/sketches/SJ5ob10Px)
+* Dong Chan - [Random Mosaic](https://alpha.editor.p5js.org/full/B1kvASpPl) - [Code](https://alpha.editor.p5js.org/doulcks/sketches/B1kvASpPl)
+* Ji Young -[drop, stain] (https://alpha.editor.p5js.org/full/S18wxdaDe)
+* Kritchaya -
+* Pilar -[Firefly lovers] (http://itp.pilargomezruiz.com/2017/01/31/w1-firefly-lovers/)
+* Nicola -
+* Oriana - (https://alpha.editor.p5js.org/Oriana/sketches/rkTHLQADe)
+* Paula -
+* Seunghwan -
+* Tiri -[noisy line](http://xxx.tiri.xxx/nature-of-code-week1-noisy-line/) - [noisy line](https://alpha.editor.p5js.org/Tiri/sketches/rkaRgWAwe)
+* Utsav -
+* Yun - [3D RandomWalker] (http://seetheunseen.xyz/natureofcode/week1/lines_drawing.html), [Source Code] (https://codepen.io/YUNNN/pen/EZoMqE?editors=0010) - Animation is not showing
+* Yuqiao -[cross](https://alpha.editor.p5js.org/YuqiaoQin/sketches/BJO0V9awe)
+* Zhuoxi -
+* Jade - [Flung out of space] (http://alpha.editor.p5js.org/full/Syuhw5awl), [Code] (http://alpha.editor.p5js.org/Jade/sketches/Syuhw5awl)
