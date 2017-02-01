@@ -72,6 +72,7 @@
 * Mint - [Code](https://alpha.editor.p5js.org/wboony/sketches/H15_-1J_l), [Blog](https://www.worayalab.com/nature-of-code/)
 * Xinyu (Shelley) -[random walker](http://www.shelleyhu.com/2017/02/01/week-1-random-walker/) and [literally random walker](https://vimeo.com/201361789)
 * Tong - [Random Circle (google drive)](https://drive.google.com/drive/folders/0B_wjjKDFNiwFdllCY0FzaDlfUHc) and [Post Here](http://www.xitongxu.com/2017/02/01/random-circle/) 
+* Teresa - [Fireworks](https://alpha.editor.p5js.org/tianrandesign/sketches/SkAr2ARwl) 
 
 ### Post your work - Tuesday Section!
 * Aaron -
