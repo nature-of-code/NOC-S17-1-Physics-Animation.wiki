@@ -69,7 +69,7 @@
 * Pan -[random walker](https://alpha.editor.p5js.org/full/HkBRI1k_x) and[blog](http://www.panpanstudio.com/2017/02/01/week-1-random-walker/)
 * Paula - Images walking [http://www.paulaleonvendagar.com/2017/02/01/just-testing-with-images-that-walk/] (https://alpha.editor.p5js.org/paulaleonvendagar/sketches/HJUW-e1dg)
 * Steven - [Homework 1](http://stevenraysimon.com/itp/natureCode.html)
-* Mint -
+* Mint - [Code](https://alpha.editor.p5js.org/wboony/sketches/H15_-1J_l),[Blog](https://www.worayalab.com/nature-of-code/)
 * Xinyu (Shelley) -[random walker](http://www.shelleyhu.com/2017/02/01/week-1-random-walker/) and [literally random walker](https://vimeo.com/201361789)
 * Tong - [Random Circle (google drive)](https://drive.google.com/drive/folders/0B_wjjKDFNiwFdllCY0FzaDlfUHc) and [Post Here](http://www.xitongxu.com/2017/02/01/random-circle/) 
 
