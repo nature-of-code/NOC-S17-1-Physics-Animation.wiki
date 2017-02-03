@@ -9,7 +9,7 @@
 
 ## Chapter 1: Vectors
 * [1.1: Bouncing ball with no vectors](http://alpha.editor.p5js.org/natureofcode/sketches/Sk4d-UUPx)
-* [1.2: Bouncing ball with PVectors](http://alpha.editor.p5js.org/natureofcode/sketches/rkIaZUIvx)
+* [1.2: Bouncing ball with vectors](http://alpha.editor.p5js.org/natureofcode/sketches/rkIaZUIvx)
 * [1.3: Vector subtraction](http://alpha.editor.p5js.org/natureofcode/sketches/H14-fI8Px)
 * [1.4: Multiplying a vector](http://alpha.editor.p5js.org/natureofcode/sketches/HkoNf8Uve)
 * [1.5: Vector magnitude](http://alpha.editor.p5js.org/natureofcode/sketches/SyeuMLLvg)
