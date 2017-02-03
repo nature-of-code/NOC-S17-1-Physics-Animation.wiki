@@ -4,11 +4,15 @@
   * [Videos 2.1 - 2.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZRrqLcQ5BkBKmBLiGD8n4O)
   * [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp02_forces)
   * [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp02_forces)
-* You might preview some of the Chapter 3 and 4 book and videos after you finish your assignment.
+* Next week we will look at both [Chapter 3](http://natureofcode.com/book/chapter-3-oscillation/) and [Chapter 4](http://natureofcode.com/book/chapter-4-particle-systems/) from The Nature of Code. After you finish your homework, if you have some extra time, you might scan over the text or [watch a few of the videos](https://www.youtube.com/user/shiffman/playlists?shelf_id=6&sort=dd&view=50) in advance. It's a lot of material so I'm just going to cover a few key aspects in class.
 
 ## In-class Examples
 * [Tues Particle Physics](http://alpha.editor.p5js.org/natureofcode/sketches/Sy-fhmRwx)
 * [Tues Particle Attraction](http://alpha.editor.p5js.org/natureofcode/sketches/SyFkDVCwx)
+* [Wed Particle Attraction Processing](https://drive.google.com/open?id=0B_wjjKDFNiwFa3k0WDlJVjhVaUk)
+* [Wed Particle Attraction p5.js](http://alpha.editor.p5js.org/natureofcode/sketches/B16yYK1dx)
+* [Noise Path 1](http://alpha.editor.p5js.org/natureofcode/sketches/HJUOX_1dx)
+* [Noise Path 2](http://alpha.editor.p5js.org/natureofcode/sketches/ryvhHuJ_e)
 
 ## Assignment: Choose one or create your own.
 * Rework your motion sketch from week 1 using vectors (`PVector` in Processing, `p5.Vector` in p5).  Try incorporating the concept of _forces_ into the environment by affecting _only_ the acceleration.   Create a formula for calculating a dynamic acceleration, one that changes over time based on any number of factors.  What happens if you make more than one object via an array.
