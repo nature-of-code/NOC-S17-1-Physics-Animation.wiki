@@ -24,3 +24,18 @@
 * Use the concept of forces to visualize some input (could be data, literal example would be get windspeed online and translate to a wind force in p5, but feel free to think more abstractly)
 * Build a sketch that has both "Movers" and "Attractors".  What if you make the Attractors invisible?  Can you create a pattern / design from the trails of objects moving around attractors?  See the [Metropop Denim project by Clayton Cubitt and Tom Carden](http://processing.org/exhibition/works/metropop/) for an example.
 * Model the [terminal velocity of a cat](http://www.radiolab.org/story/94843-taking-plunge/).
+
+### Directions
+   * Document your work on the web and link to it below.  
+   * If you are using Processing or some other offline tool, add a <b>copy</b> of your work to [our shared Google Drive folder](https://drive.google.com/open?id=0By7ZpDBHBRssaVRKNDF3ZnNoZ0k).  If you are using the [p5.js web editor](alpha.editor.p5js.org) or other online editor like [codepen](http://codepen.io/), you do not need to share your code this way.
+   * Try to post by the evening before class if at all possible.
+   * Add any questions below.
+
+### Questions
+* your question here -- your name (optional)
+   * an answer will appear here
+
+### Post your work - Tuesday Section!
+
+### Post your work - Wednesday Section!
+
