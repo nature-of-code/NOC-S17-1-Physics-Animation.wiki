@@ -53,3 +53,54 @@
 * [4.5: Particle system inheritance and polymorphism](http://alpha.editor.p5js.org/natureofcode/sketches/rkJJFxbOe)
 * [4.6: Particle system with forces](http://alpha.editor.p5js.org/natureofcode/sketches/rkrHFebul)
 * [4.7: ParticleSystem with repeller](http://alpha.editor.p5js.org/natureofcode/sketches/rkVTFxZ_e)
+
+## Chapter 5: Physics Libraries
+* [5.1: A comfortable and cozy Processing sketch that needs a little Box2D](http://alpha.editor.p5js.org/natureofcode/sketches/B1JeAxZug)
+* [5.1 Solved: A comfortable and cozy Processing sketch that needs a little Box2D](http://alpha.editor.p5js.org/natureofcode/sketches/HknP7oXul)
+* [5.2: Falling boxes hitting boundaries](http://alpha.editor.p5js.org/natureofcode/sketches/Hydt7j7Og)
+* [5.3: ChainShape with three hard-coded vertices](http://alpha.editor.p5js.org/natureofcode/sketches/HyzmEoXux)
+* [5.4: Polygon shapes](http://alpha.editor.p5js.org/natureofcode/sketches/S1HbHimug)
+* [5.5: Multiple shapes on one body](http://alpha.editor.p5js.org/natureofcode/sketches/H19oriQ_e)
+* [5.6: DistanceJoint](http://alpha.editor.p5js.org/natureofcode/sketches/r1OJKj7Ox)
+* [5.7: Spinning Windmill](http://alpha.editor.p5js.org/natureofcode/sketches/rJk9tjQ_e)
+* [5.8: MouseJoint demonstration](http://alpha.editor.p5js.org/natureofcode/sketches/Bysr9jXOl)
+* [5.9: CollisionListening](http://alpha.editor.p5js.org/natureofcode/sketches/SyE0cs7dg)
+
+## Chapter 6: Autonomous Agents
+*[6.1: Seeking a target](http://alpha.editor.p5js.org/natureofcode/sketches/r1imr2mdx)
+*[6.2: Arrive steering behavior](http://alpha.editor.p5js.org/natureofcode/sketches/S1jFHnQ_l)
+*[6.3: “Stay within walls” steering behavior](http://alpha.editor.p5js.org/natureofcode/sketches/ByOTB3Q_e)
+*[6.4: Flow field following](http://alpha.editor.p5js.org/natureofcode/sketches/HyDQIh7Ox)
+*[6.5: Simple path following](http://alpha.editor.p5js.org/natureofcode/sketches/HJ6uU2QOx)
+*[6.6: Path following](http://alpha.editor.p5js.org/natureofcode/sketches/Hk7CL3mOe)
+*[6.7: Group behavior: Separation](http://alpha.editor.p5js.org/natureofcode/sketches/Hk67wnQOg)
+*[6.8: Combining steering behaviors: Seek and separate](http://alpha.editor.p5js.org/natureofcode/sketches/Byr_DhXul)
+*[6.9: Flocking](http://alpha.editor.p5js.org/natureofcode/sketches/BJ12w2mOx)
+
+## Chapter 7: Cellular Automata
+*[7.1: Wolfram elementary cellular automata](http://alpha.editor.p5js.org/natureofcode/sketches/B1D76hQug)
+*[7.2: Game of Life](http://alpha.editor.p5js.org/natureofcode/sketches/Hy8uT3Qux)
+*[7.3: Game of Life OOP](http://alpha.editor.p5js.org/natureofcode/sketches/SyO0p3mux)
+
+## Chapter 8: Fractals
+*[8.1: Recursive Circles I](http://alpha.editor.p5js.org/natureofcode/sketches/SyjffpmOl)
+*[8.2: Recursion twice](http://alpha.editor.p5js.org/natureofcode/sketches/S1NQfaQOg)
+*[8.3: Recursion four times](http://alpha.editor.p5js.org/natureofcode/sketches/r1-HfaXux)
+*[8.4: Cantor set](http://alpha.editor.p5js.org/natureofcode/sketches/rkj_zTXde)
+*[8.5: Koch curve](http://alpha.editor.p5js.org/natureofcode/sketches/rJUB76mdl)
+*[8.5: Koch curve simple](http://alpha.editor.p5js.org/natureofcode/sketches/rJIRm6XOx)
+*[8.6/8.7: Recursive tree](http://alpha.editor.p5js.org/natureofcode/sketches/SJY746XOg)
+*[8.8: Stochastic tree](http://alpha.editor.p5js.org/natureofcode/sketches/H1QwVaX_x)
+*[8.9: Simple L-system sentence generation](http://alpha.editor.p5js.org/natureofcode/sketches/Hyx9Vam_l)
+*[8.10: LSystem](http://alpha.editor.p5js.org/natureofcode/sketches/By4ED6mOg)
+
+## Chapter 9: The Evolution of Code
+*[9.1: Genetic algorithm: Evolving Shakespeare](http://alpha.editor.p5js.org/natureofcode/sketches/B1GHYpQul)
+*[9.1: Genetic algorithm: Evolving Shakespeare - Simplified](http://alpha.editor.p5js.org/natureofcode/sketches/Bk4wFpXul)
+*[9.2: Simple Smart Rockets](http://alpha.editor.p5js.org/natureofcode/sketches/S1PaKpQOe)
+*[9.3: Smart Rockets](http://alpha.editor.p5js.org/natureofcode/sketches/H1Z_9pX_x)
+*[9.4: Interactive selection](http://alpha.editor.p5js.org/natureofcode/sketches/SyCZs6m_e)
+*[9.5: Evolution ecosystem](http://alpha.editor.p5js.org/natureofcode/sketches/r1b2jaXOx)
+
+## Chapter 10: Neural Networks
+*[10.1: The Perceptron](http://alpha.editor.p5js.org/natureofcode/sketches/HkJ0cRmux)
