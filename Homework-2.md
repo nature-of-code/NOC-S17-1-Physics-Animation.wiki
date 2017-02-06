@@ -36,6 +36,22 @@
    * an answer will appear here
 
 ### Post your work - Tuesday Section!
+* Aaron -
+* Daniella - 
+* Danni - 
+* Dong Chan - 
+* Ji Young -
+* Pilar -
+* Nicola -
+* Oriana - 
+* Paula - 
+* Seunghwan -
+* Tiri -
+* Utsav -
+* Yun - 
+* Yuqiao -
+* Zhuoxi -
+* Jade - 
 
 ### Post your work - Wednesday Section!
 
