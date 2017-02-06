@@ -54,4 +54,20 @@
 * Jade - 
 
 ### Post your work - Wednesday Section!
+* Alex - 
+* Anne - 
+* Corbin -
+* Daniel -
+* Ella -
+* Grau -
+* Jinhee -
+* Diana -
+* Manning - 
+* Miao -
+* Pan -
+* Paula - 
 * Steven - [Homework 2](http://stevenraysimon.com/itp/natureCode.html)
+* Mint - 
+* Xinyu 
+* Tong -
+* Teresa - 
