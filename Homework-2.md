@@ -48,7 +48,7 @@
 * Seunghwan -
 * Tiri -
 * Utsav -
-* Yun - [leaves and drops] (https://alpha.editor.p5js.org/full/ryz0ToIOx)
+* Yun - [Leaves and Drops] (https://alpha.editor.p5js.org/full/ryz0ToIOx)
 * Yuqiao -
 * Zhuoxi -
 * Jade - 
