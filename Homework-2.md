@@ -37,6 +37,7 @@
 
 ### Post your work - Tuesday Section!
 * Aaron -
+* Ada - [Particles and Attractors](https://adazhaoblog.wordpress.com/category/nature-of-code/)
 * Daniella - 
 * Danni - 
 * Dong Chan - 
