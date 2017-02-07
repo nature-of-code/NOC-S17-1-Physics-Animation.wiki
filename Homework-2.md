@@ -34,6 +34,7 @@
 ### Questions
 * your question here -- your name (optional)
    * an answer will appear here
+   * What is the difference between setMag and limit?
 
 ### Post your work - Tuesday Section!
 * Aaron -
@@ -50,7 +51,7 @@
 * Tiri -
 * Utsav -
 * Yun - [Leaves and Drops] (https://alpha.editor.p5js.org/full/ryz0ToIOx)
-* Yuqiao -
+* Yuqiao -[star cloud](https://alpha.editor.p5js.org/YuqiaoQin/sketches/SyFaITU_g)
 * Zhuoxi -
 * Jade - 
 
