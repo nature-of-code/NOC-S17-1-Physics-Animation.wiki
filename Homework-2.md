@@ -49,7 +49,7 @@
 * Manning - 
 * Miao -
 * Pan - [drop a ball](https://alpha.editor.p5js.org/pan8915/sketches/Syg1zLd_x)
-* Paula - 
+* Paula - [http://www.paulaleonvendagar.com/wp-admin/post.php?post=659&action=edit]
 * Steven - [Homework 2](http://stevenraysimon.com/itp/natureCode.html)
 * Mint - 
 * Shelley - [Force](http://www.shelleyhu.com/2017/02/08/week-2-force/)
