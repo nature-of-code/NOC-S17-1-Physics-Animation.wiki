@@ -52,7 +52,7 @@
 * Paula - 
 * Steven - [Homework 2](http://stevenraysimon.com/itp/natureCode.html)
 * Mint - 
-* Xinyu 
+* Shelley - [Force](http://www.shelleyhu.com/2017/02/08/week-2-force/)
 * Tong - [Chasing](http://www.xitongxu.com/2017/02/07/chasing-fires/)
 * Teresa - 
 
