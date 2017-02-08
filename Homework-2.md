@@ -34,7 +34,8 @@
 ### Questions
 * your question here -- your name (optional)
    * an answer will appear here
-   * What is the difference between setMag and limit?
+* What is the difference between `setMag() and `limit()`?
+   * Let's say `v` has a magnitude of 5.  `v.setMag(10)` --> a magnitude of 10.  `v.limit(10)` --> a magnitude of 5.  `limit()` only sets the magnitude to that number if it exceeds the value whereas `setMag()` always sets the magnitude to the number.
 
 ### Post your work - Wednesday Section!
 * Alex - [Using the Force] (http://www.alexfast.net/category/nature-of-code/) 
