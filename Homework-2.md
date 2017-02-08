@@ -54,7 +54,7 @@
 * Mint - 
 * Shelley - [Force](http://www.shelleyhu.com/2017/02/08/week-2-force/)
 * Tong - [Chasing](http://www.xitongxu.com/2017/02/07/chasing-fires/)
-* Teresa -[Foraging](https://alpha.editor.p5js.org/full/r1AyvGd_e)
+* Teresa -[Foraging](https://alpha.editor.p5js.org/tianrandesign/sketches/r1AyvGd_e)
 * Luqian - [week2](http://alpha.editor.p5js.org/LuqianChen/sketches/ryR0nxO_e) 
 
 ### Post your work - Tuesday Section!
