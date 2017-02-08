@@ -52,7 +52,7 @@
 * Steven - [Homework 2](http://stevenraysimon.com/itp/natureCode.html)
 * Mint - 
 * Xinyu 
-* Tong -
+* Tong - [Chasing](http://www.xitongxu.com/2017/02/07/chasing-fires/)
 * Teresa - 
 
 ### Post your work - Tuesday Section!
