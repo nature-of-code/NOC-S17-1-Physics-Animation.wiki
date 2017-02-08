@@ -48,7 +48,7 @@
 * Diana -
 * Manning - 
 * Miao -
-* Pan -
+* Pan - [drop a ball](https://alpha.editor.p5js.org/pan8915/sketches/Syg1zLd_x)
 * Paula - 
 * Steven - [Homework 2](http://stevenraysimon.com/itp/natureCode.html)
 * Mint - 
