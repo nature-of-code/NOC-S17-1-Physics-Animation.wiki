@@ -45,7 +45,7 @@
 * Ella -
 * Grau -
 * Jinhee -
-* Diana -
+* Diana -[Blog](http://kyungana.com/2017/02/08/week3_vectors-and-forces/)
 * Manning - 
 * Miao -[starfield](http://alpha.editor.p5js.org/miaotian/sketches/HksGJfdug)
 * Pan - [drop a ball](https://alpha.editor.p5js.org/pan8915/sketches/Syg1zLd_x)
