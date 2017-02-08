@@ -36,6 +36,25 @@
    * an answer will appear here
    * What is the difference between setMag and limit?
 
+### Post your work - Wednesday Section!
+* Alex - [Using the Force] (http://www.alexfast.net/category/nature-of-code/) 
+* Anne - [Button Bounce](https://alpha.editor.p5js.org/AnneKGoodfriend/sketches/H1wZB-r_g), [Click to Grow](https://alpha.editor.p5js.org/AnneKGoodfriend/sketches/rkkaDWHOe), [Many Bouncing Buttons](https://alpha.editor.p5js.org/AnneKGoodfriend/sketches/H1gBXXBOg)
+* Corbin -
+* Daniel -
+* Ella -
+* Grau -
+* Jinhee -
+* Diana -
+* Manning - 
+* Miao -
+* Pan -
+* Paula - 
+* Steven - [Homework 2](http://stevenraysimon.com/itp/natureCode.html)
+* Mint - 
+* Xinyu 
+* Tong -
+* Teresa - 
+
 ### Post your work - Tuesday Section!
 * Aaron -
 * Ada - [Particles and Attractors](https://adazhaoblog.wordpress.com/category/nature-of-code/)
@@ -55,22 +74,3 @@
 * Yuqiao -[star cloud](https://alpha.editor.p5js.org/YuqiaoQin/sketches/SyFaITU_g)
 * Zhuoxi -
 * Jade - 
-
-### Post your work - Wednesday Section!
-* Alex - [Using the Force] (http://www.alexfast.net/category/nature-of-code/) 
-* Anne - [Button Bounce](https://alpha.editor.p5js.org/AnneKGoodfriend/sketches/H1wZB-r_g), [Click to Grow](https://alpha.editor.p5js.org/AnneKGoodfriend/sketches/rkkaDWHOe), [Many Bouncing Buttons](https://alpha.editor.p5js.org/AnneKGoodfriend/sketches/H1gBXXBOg)
-* Corbin -
-* Daniel -
-* Ella -
-* Grau -
-* Jinhee -
-* Diana -
-* Manning - 
-* Miao -
-* Pan -
-* Paula - 
-* Steven - [Homework 2](http://stevenraysimon.com/itp/natureCode.html)
-* Mint - 
-* Xinyu 
-* Tong -
-* Teresa - 
