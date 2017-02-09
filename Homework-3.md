@@ -45,3 +45,43 @@
 ### Questions
 * your question here -- your name (optional)
    * an answer will appear here
+
+### Post your work - Tuesday Section!
+* Aaron -
+* Ada - 
+* Daniella - 
+* Danni -
+* Dong Chan - 
+* Ji Young - 
+* Pilar -
+* Michael - 
+* Nicola -
+* Oriana - 
+* Paula - 
+* Seunghwan -
+* Tiri - 
+* Utsav - 
+* Yun - 
+* Yuqiao -
+* Zhuoxi -
+* Jade - 
+
+### Post your work - Wednesday Section!
+* Alex - 
+* Anne -
+* Corbin -
+* Daniel -
+* Ella -
+* Grau -
+* Jinhee -
+* Diana -
+* Manning - 
+* Miao -
+* Pan - 
+* Paula - 
+* Steven - 
+* Mint - 
+* Shelley - 
+* Tong -
+* Teresa -
+* Luqian -
