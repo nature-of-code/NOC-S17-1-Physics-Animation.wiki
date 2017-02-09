@@ -1,3 +1,16 @@
+## Review
+* Oscillation
+  * [Nature of Code Chapter 3](http://natureofcode.com/book/chapter-3-oscillation/)
+  * [Chapter 3 Videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bR4BcLjHHTopXItSjRA7yG)
+  * [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp03_oscillation)
+  * [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp03_oscillation)
+* Particle Systems
+  * [Nature of Code Chapter 4](http://natureofcode.com/book/chapter-4-systems/)
+  * [Chapter 4 Videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Z9hI4mSgx2FlE5w8zvjmEy)
+  * [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp04_systems)
+  * [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp04_systems)
+* Next week we will look at [Chapter 6](http://natureofcode.com/book/chapter-6-agents/). After you finish your homework, if you have some extra time, you might scan over the text or [watch a few of the videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6YHt0dtyf4uiw8tKOxQLvlW) in advance. 
+
 ### Oscillate! Add it to a previous assignment or make a new one.  Some suggestions:
 
 * Design a creature with oscillating parts (legs, wings, antennae, etc.)  Consider tying the speed of oscillation to the speed of the creature's linear motion.  Can you make it appear that the creature's internal mechanics (oscillation) drive its locomotion? [Example solution](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp03_oscillation/AttractionArrayWithOscillation).
