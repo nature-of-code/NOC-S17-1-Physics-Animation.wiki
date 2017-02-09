@@ -11,8 +11,13 @@
   * [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp04_systems)
 * Next week we will look at [Chapter 6](http://natureofcode.com/book/chapter-6-agents/). After you finish your homework, if you have some extra time, you might scan over the text or [watch a few of the videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6YHt0dtyf4uiw8tKOxQLvlW) in advance. 
 
-### Oscillate! Add it to a previous assignment or make a new one.  Some suggestions:
+## In-class Examples
+* [Polar Spiral](http://alpha.editor.p5js.org/natureofcode/sketches/Bk9KyuDul)
+* [Angular Motion](http://alpha.editor.p5js.org/natureofcode/sketches/rJm6GpOOl)
+* [Graph Wave](http://alpha.editor.p5js.org/natureofcode/sketches/rymjJaude)
+* [XY Harmonic Motion](http://alpha.editor.p5js.org/natureofcode/sketches/S1MpTnuOe)
 
+## Assignment: Choose one or create your own.
 * Design a creature with oscillating parts (legs, wings, antennae, etc.)  Consider tying the speed of oscillation to the speed of the creature's linear motion.  Can you make it appear that the creature's internal mechanics (oscillation) drive its locomotion? [Example solution](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp03_oscillation/AttractionArrayWithOscillation).
 * Play with [polar roses](http://en.wikipedia.org/wiki/Rose_%28mathematics%29)
 * Create a simulation where objects are shot out of a cannon.  Each object should experience a sudden force when shot (just once) as well as gravity (always present).   Add rotation to the object to model its spin as its shot from the cannon.  How realistic can you make it look?
@@ -24,10 +29,19 @@
 * Using the Spring example as a basis, create a system of multiple bobs and spring connections.  How would you have a Bob connected to a Bob with no fixed anchor? ([Sample Answer 1](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp03_oscillation/Exercise_3_16_springs), [Sample Answer 2](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp03_oscillation/Exercise_3_16_springs_array))
 * Apply other forces (liquid drag, wind) to the spring and pendulum simulations.
 * Research and implement a simulation of [Torque](http://en.wikipedia.org/wiki/Torque).
+* Oscillation in other mediums
+  * Oscillating colors? sizes? number of elements on the screen?
+  * Use oscillation to control the timing of events on the screen: sounds, the appearance and disappearance of elements.
+  * Create polyrhythms with different oscillating patterns that come in and out of phase with each other.
+  * Create oscillating pitch patterns in sound.
+  * Oscillate playback position or speed of a video.
 
-### Oscillation in other mediums
-* Oscillating colors? sizes? number of elements on the screen?
-* Use oscillation to control the timing of events on the screen: sounds, the appearance and disappearance of elements.
-* Create polyrhythms with different oscillating patterns that come in and out of phase with each other.
-* Create oscillating pitch patterns in sound.
-* Oscillate playback position or speed of a video.
+### Directions
+   * Document your work on the web and link to it below.  
+   * If you are using Processing or some other offline tool, add a <b>copy</b> of your work to [our shared Google Drive folder](https://drive.google.com/open?id=0By7ZpDBHBRssaVRKNDF3ZnNoZ0k).  If you are using the [p5.js web editor](alpha.editor.p5js.org) or other online editor like [codepen](http://codepen.io/), you do not need to share your code this way.
+   * Try to post by the evening before class if at all possible.
+   * Add any questions below.
+
+### Questions
+* your question here -- your name (optional)
+   * an answer will appear here
