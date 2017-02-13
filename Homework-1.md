@@ -93,3 +93,4 @@
 * Yuqiao -[cross](https://alpha.editor.p5js.org/YuqiaoQin/sketches/BJO0V9awe)
 * Zhuoxi -
 * Jade - [Flung out of space] (http://alpha.editor.p5js.org/full/Syuhw5awl), [Code] (http://alpha.editor.p5js.org/Jade/sketches/Syuhw5awl)
+* Yeseul - [Different Frequencies] (http://yeseul-itp.tumblr.com/tagged/natureofcode)
