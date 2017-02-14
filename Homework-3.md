@@ -62,7 +62,6 @@
 * Michael - 
 * Nicola -
 * Oriana - 
-* Paula - 
 * Seunghwan -
 * Tiri - 
 * Utsav - 
