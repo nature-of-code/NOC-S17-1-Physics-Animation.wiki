@@ -44,7 +44,7 @@
 
 ### Questions
 * your question here -- your name (optional)
-   * an answer will appear here
+   * vector.rotate does not give the correct angle [Sample](https://alpha.editor.p5js.org/adazhao/sketches/HJoXFxxKe)
 
 ### Post your work - Tuesday Section!
 * Aaron -
