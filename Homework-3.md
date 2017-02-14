@@ -70,6 +70,7 @@
 * Zhuoxi -
 * Jade - 
 * Mint - [Flower try to Attract](http://alpha.editor.p5js.org/wboony/sketches/rk6cXlxKe), [Flower Pattern](http://alpha.editor.p5js.org/wboony/sketches/SJLf0ylYe)
+* Yeseul - [Still on the way to make a grid of springs...](https://www.flickr.com/gp/137961649@N04/0A4144)
 
 ### Post your work - Wednesday Section!
 * Alex - 
