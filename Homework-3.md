@@ -61,7 +61,7 @@
 * Seunghwan -
 * Tiri - 
 * Utsav - 
-* Yun - 
+* Yun - [Circular Moving Objects] (http://seetheunseen.xyz/2017/natureofcode/week3/index.html)
 * Yuqiao -
 * Zhuoxi -
 * Jade - 
