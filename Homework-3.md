@@ -80,7 +80,7 @@
 * Pan - 
 * Paula - 
 * Steven - 
-* Mint - [Flower Attract (Not Yet)](http://alpha.editor.p5js.org/wboony/sketches/rk6cXlxKe)
+* Mint - [Flower try to Attract](http://alpha.editor.p5js.org/wboony/sketches/rk6cXlxKe),[Flower Pattern](http://alpha.editor.p5js.org/wboony/sketches/SJLf0ylYe)
 * Shelley - 
 * Tong -
 * Teresa -
