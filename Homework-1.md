@@ -79,7 +79,7 @@
 * Daniella - (http://www.0oda.com/a-certain-chance/)
 * Danni - (https://alpha.editor.p5js.org/dannihuang/sketches/SJ5ob10Px)
 * Dong Chan - [Random Mosaic](https://alpha.editor.p5js.org/full/B1kvASpPl) - [Code](https://alpha.editor.p5js.org/doulcks/sketches/B1kvASpPl)
-* Ji Young -[drop, stain] (https://alpha.editor.p5js.org/full/S18wxdaDe)
+* Ji Young -[Circular Grid] (https://alpha.editor.p5js.org/full/HJJKrulYl)
 * Kritchaya -
 * Pilar -[Firefly lovers] (http://itp.pilargomezruiz.com/2017/01/31/w1-firefly-lovers/)
 * Michael - [randomWalkerLand](http://alpha.editor.p5js.org/mgs/sketches/r1RhIxvOg)
