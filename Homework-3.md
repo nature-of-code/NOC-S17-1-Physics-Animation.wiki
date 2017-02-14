@@ -68,6 +68,7 @@
 * Yuqiao -
 * Zhuoxi -
 * Jade - 
+* Mint - [Flower try to Attract](http://alpha.editor.p5js.org/wboony/sketches/rk6cXlxKe),[Flower Pattern](http://alpha.editor.p5js.org/wboony/sketches/SJLf0ylYe)
 
 ### Post your work - Wednesday Section!
 * Alex - 
@@ -83,7 +84,6 @@
 * Pan - 
 * Paula - 
 * Steven - 
-* Mint - [Flower try to Attract](http://alpha.editor.p5js.org/wboony/sketches/rk6cXlxKe),[Flower Pattern](http://alpha.editor.p5js.org/wboony/sketches/SJLf0ylYe)
 * Shelley - 
 * Tong -
 * Teresa -
