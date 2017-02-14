@@ -45,6 +45,9 @@
 ### Questions
 * your question here -- your name (optional)
    * vector.rotate does not give the correct angle [Sample](https://alpha.editor.p5js.org/adazhao/sketches/HJoXFxxKe) -- Ada
+* I think my question is I couldn’t successfully get the object to attract each other and I don’t know why it’s not working. -Mint
+   * return force? didn't return the correct force?
+
 
 ### Post your work - Tuesday Section!
 * Aaron -
