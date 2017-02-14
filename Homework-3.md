@@ -63,7 +63,7 @@
 * Nicola -
 * Oriana - 
 * Seunghwan -
-* Tiri - 
+* Tiri - [polar flower](http://alpha.editor.p5js.org/Tiri/sketches/H1c5jFgKx)
 * Utsav - 
 * Yun - [Circular Moving Objects] (http://seetheunseen.xyz/2017/natureofcode/week3/index.html)
 * Yuqiao -
