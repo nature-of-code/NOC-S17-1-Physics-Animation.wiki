@@ -44,11 +44,11 @@
 
 ### Questions
 * your question here -- your name (optional)
-   * vector.rotate does not give the correct angle [Sample](https://alpha.editor.p5js.org/adazhao/sketches/HJoXFxxKe)
+   * vector.rotate does not give the correct angle [Sample](https://alpha.editor.p5js.org/adazhao/sketches/HJoXFxxKe) -- Ada
 
 ### Post your work - Tuesday Section!
 * Aaron -
-* Ada - 
+* Ada - [Box and Inclined Plane](https://adazhaoblog.wordpress.com/2017/02/13/box-incline/)
 * Daniella - 
 * Danni -
 * Dong Chan - 
