@@ -83,7 +83,7 @@
 * Jinhee -
 * Diana -
 * Manning - 
-* Miao -
+* Miao - [Rush Hour] (http://player.thebookofshaders.com/?log=170214232537)
 * Pan - 
 * Paula - 
 * Steven - 
