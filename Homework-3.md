@@ -45,7 +45,7 @@
 ### Questions
 * your question here -- your name (optional)
    * vector.rotate does not give the correct angle [Sample](https://alpha.editor.p5js.org/adazhao/sketches/HJoXFxxKe) -- Ada
-* I think my question is I couldn’t successfully get the object to attract each other and I don’t know why it’s not working. -Mint
+* I think my question is I couldn’t successfully get the object to attract each other and I don’t know why it’s not working. I tried to get the mover’s object(flower) to animate according to the attractor’s radius(circle in the middle). The circle would be getting bigger and smaller in the middle. -Mint
    * return force? didn't return the correct force?
 
 
