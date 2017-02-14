@@ -47,6 +47,8 @@
    * vector.rotate does not give the correct angle [Sample](https://alpha.editor.p5js.org/adazhao/sketches/HJoXFxxKe) -- Ada
 * I think my question is I couldn’t successfully get the object to attract each other and I don’t know why it’s not working. I tried to get the mover’s object(flower) to animate according to the attractor’s radius(circle in the middle). The circle would be getting bigger and smaller in the middle. --Mint
    * return force? didn't return the correct force?
+* Can we do an example of subtracting vectors in P5?-Pilar
+*Is is possible to map to just one of the values of a vector? (eg. just the loc.y component of a location vector)-Pilar
 
 
 ### Post your work - Tuesday Section!
