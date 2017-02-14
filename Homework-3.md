@@ -54,7 +54,7 @@
 * Ada - [Box and Inclined Plane](https://adazhaoblog.wordpress.com/2017/02/13/box-incline/)
 * Daniella - 
 * Danni -
-* Dong Chan - 
+* Dong Chan - uploaded on Google drive
 * Ji Young - [Circle] (https://alpha.editor.p5js.org/full/r1ObXEgKl), [Blog Post](http://www.jiyoungchun.com/2017/02/14/nature-of-code-circle/)
 * Pilar -
 * Michael - 
