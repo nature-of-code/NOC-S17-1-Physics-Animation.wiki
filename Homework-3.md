@@ -51,6 +51,25 @@
 * Is is possible to map to just one of the values of a vector? (eg. just the loc.y component of a location vector)-Pilar
 
 
+### Post your work - Wednesday Section! 
+* Alex - 
+* Anne -
+* Corbin -
+* Daniel -
+* Ella -
+* Grau -
+* Jinhee -
+* Diana -
+* Manning - 
+* Miao - [Rush Hour] (http://thebookofshaders.com/edit.php?log=170214232751)
+* Pan - 
+* Paula - 
+* Steven - 
+* Shelley - 
+* Tong -
+* Teresa -
+* Luqian -
+
 ### Post your work - Tuesday Section!
 * Aaron -
 * Ada - [Box and Inclined Plane](https://adazhaoblog.wordpress.com/2017/02/13/box-incline/)
@@ -72,22 +91,3 @@
 * Mint - [Flower try to Attract](http://alpha.editor.p5js.org/wboony/sketches/rk6cXlxKe), [Flower Pattern](http://alpha.editor.p5js.org/wboony/sketches/SJLf0ylYe)
 * Yeseul - [Still on the way to make a grid of springs...](https://www.flickr.com/gp/137961649@N04/0A4144)
 * Jamal - [Homework 3](https://github.com/jamalCombs/cannot-find-my-way/blob/master/img/screen_capture.JPG)
-
-### Post your work - Wednesday Section! 
-* Alex - 
-* Anne -
-* Corbin -
-* Daniel -
-* Ella -
-* Grau -
-* Jinhee -
-* Diana -
-* Manning - 
-* Miao - [Rush Hour] (http://thebookofshaders.com/edit.php?log=170214232751)
-* Pan - 
-* Paula - 
-* Steven - 
-* Shelley - 
-* Tong -
-* Teresa -
-* Luqian -
