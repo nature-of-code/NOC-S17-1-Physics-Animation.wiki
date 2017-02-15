@@ -64,7 +64,7 @@
 * Miao - [Rush Hour] (http://thebookofshaders.com/edit.php?log=170214232751)
 * Pan - [rotation] (http://thebookofshaders.com/edit.php?log=170215045828)
 * Paula - 
-* Steven - 
+* Steven - [Guitar Strings] (http://stevenraysimon.com/itp/natureCode.html)
 * Shelley - [Math and Colors](http://www.shelleyhu.com/2017/02/15/week-3-math-and-colors/)
 * Tong - [Mathematical Pattern] (http://www.xitongxu.com/2017/02/15/mathematical-pattern/)
 * Teresa -
