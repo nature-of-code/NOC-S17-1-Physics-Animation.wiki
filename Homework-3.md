@@ -62,7 +62,7 @@
 * Diana -
 * Manning - 
 * Miao - [Rush Hour] (http://thebookofshaders.com/edit.php?log=170214232751)
-* Pan - 
+* Pan - [rotation] (http://thebookofshaders.com/edit.php?log=170215045828)
 * Paula - 
 * Steven - 
 * Shelley - 
