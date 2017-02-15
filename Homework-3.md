@@ -53,7 +53,7 @@
 
 ### Post your work - Wednesday Section! 
 * Alex - [Polar Rex] (http://www.alexfast.net/2017/02/14/polar-rectangles/)
-* Anne -
+* Anne - [slider wave](https://alpha.editor.p5js.org/AnneKGoodfriend/sketches/Sk9hmUAOe), [slider flower](https://alpha.editor.p5js.org/AnneKGoodfriend/sketches/SJnngu0ue)
 * Corbin -
 * Daniel - [physics controller](http://danielsilber-baker.com/physicsController/) - [the documentation](http://www.danielsilber-baker.com/nature_of_code-w3/)
 * Ella -
