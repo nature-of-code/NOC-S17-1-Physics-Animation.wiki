@@ -66,7 +66,7 @@
 * Paula - 
 * Steven - 
 * Shelley - 
-* Tong -
+* Tong - [Mathematical Pattern] (http://www.xitongxu.com/2017/02/15/mathematical-pattern/)
 * Teresa -
 * Luqian -
 
