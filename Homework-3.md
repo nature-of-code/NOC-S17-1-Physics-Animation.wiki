@@ -55,7 +55,7 @@
 * Alex - [Polar Rex] (http://www.alexfast.net/2017/02/14/polar-rectangles/)
 * Anne -
 * Corbin -
-* Daniel -
+* Daniel - [physics controller](http://danielsilber-baker.com/physicsController/) - [the documentation](http://www.danielsilber-baker.com/nature_of_code-w3/)
 * Ella -
 * Grau -
 * Jinhee -
