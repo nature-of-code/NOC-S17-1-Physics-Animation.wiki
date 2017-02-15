@@ -69,6 +69,7 @@
 * Tong - [Mathematical Pattern] (http://www.xitongxu.com/2017/02/15/mathematical-pattern/)
 * Teresa -[Foraging2] (https://alpha.editor.p5js.org/tianrandesign/sketches/HJDzRdWKx)
 * Luqian -
+* Yueping - [Homework 3](https://vimeo.com/204185891)
 
 ### Post your work - Tuesday Section!
 * Aaron -
@@ -91,4 +92,3 @@
 * Mint - [Flower try to Attract](http://alpha.editor.p5js.org/wboony/sketches/rk6cXlxKe), [Flower Pattern](http://alpha.editor.p5js.org/wboony/sketches/SJLf0ylYe)
 * Yeseul - [Still on the way to make a grid of springs...](https://www.flickr.com/gp/137961649@N04/0A4144)
 * Jamal - [Homework 3](https://github.com/jamalCombs/cannot-find-my-way/blob/master/img/screen_capture.JPG)
-* Yueping - [Homework 3](https://vimeo.com/204185891)
