@@ -67,7 +67,7 @@
 * Steven - [Guitar Strings] (http://stevenraysimon.com/itp/natureCode.html)
 * Shelley - [Math and Colors](http://www.shelleyhu.com/2017/02/15/week-3-math-and-colors/)
 * Tong - [Mathematical Pattern] (http://www.xitongxu.com/2017/02/15/mathematical-pattern/)
-* Teresa -[Foraging] (https://alpha.editor.p5js.org/tianrandesign/sketches/HJDzRdWKx)
+* Teresa -[Foraging2] (https://alpha.editor.p5js.org/tianrandesign/sketches/HJDzRdWKx)
 * Luqian -
 
 ### Post your work - Tuesday Section!
