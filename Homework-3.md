@@ -52,7 +52,7 @@
 
 
 ### Post your work - Wednesday Section! 
-* Alex - 
+* Alex - [Polar Rex] (http://www.alexfast.net/2017/02/14/polar-rectangles/)
 * Anne -
 * Corbin -
 * Daniel -
