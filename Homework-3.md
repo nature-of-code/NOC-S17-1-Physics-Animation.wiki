@@ -65,7 +65,7 @@
 * Pan - [rotation] (http://thebookofshaders.com/edit.php?log=170215045828)
 * Paula - 
 * Steven - 
-* Shelley - 
+* Shelley - [Math and Colors](http://www.shelleyhu.com/2017/02/15/week-3-math-and-colors/)
 * Tong - [Mathematical Pattern] (http://www.xitongxu.com/2017/02/15/mathematical-pattern/)
 * Teresa -
 * Luqian -
