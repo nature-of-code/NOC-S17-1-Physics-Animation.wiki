@@ -1,15 +1,14 @@
 ## Due Tuesday/Wednesday Feb 28/March 1
 
-Now is the time to take the concepts and apply them to a project idea. The project can be anything that builds off of or is inspired by the concepts we've covered this first half of the semester (motion and physics). It can simply be an experiment inspired by the concepts from this course. Or it can be a piece of a larger project you are building for another context (thesis, another class, etc.).  You should also feel free to think non-traditionally, i.e. your project need not be a Processing or p5.js sketch.
+Now is the time to take the concepts and apply them to a project idea. The project can be anything that builds off of or is inspired by the concepts we've covered this first half of the semester (motion and physics). It can simply be a visual experiment or a piece of a larger project you are building for another context (thesis, another class, etc.). You should also feel free to think non-traditionally, i.e. your project need not be a Processing or p5.js sketch.
 
-For the first step, you should create a webpage (blog post is fine) with concise and simple documentation of the idea. This documentation should include quick code sketches that test out an aspect of the idea.  Try iterating an idea several times with multiple code sketches or try several ideas out in multiple sketches.
+For the first step, you should create a webpage (I recommend using github pages or a blog post) with concise and simple documentation of the idea. The documentation should include multiple code sketches (screen captures ok if Processing) that test out different aspects of the idea.
 
 I leave it up to you to decide what to include, but at a minimum something like:
   * Title
   * What is it in one sentence?
   * Visual mock-up: hand-drawn, made in photoshop/illustrator/etc.
-  * 3-4 simple code sketches demonstrating a single aspect of the larger concept.
-
+  * Documentation of 3-4 simple code sketches demonstrating a single aspect of the larger concept.
 
 ### Directions
    * Document your work on the web and link to it below.  
