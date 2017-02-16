@@ -1,0 +1,29 @@
+# Autonomous Agent Resources:
+* [Nature of Code Chapter 6: Autonomous Agents](http://natureofcode.com/book/chapter-6-autonomous-agents/)
+* [Videos 6.1 - 6.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6YHt0dtyf4uiw8tKOxQLvlW)
+* [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp06_agents)
+* [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp06_agents)
+* Supplemental
+  * [Reas Process Compendium](https://vimeo.com/22955812)
+  * [Braitenberg Vehicles](http://books.google.com/books/?id=7KkUAT_q_sQC)
+  * [Craig Reynolds' Steering Behaviors for Autonomous Characters](http://www.red3d.com/cwr/steer/)
+
+# Physics Engine Resources:
+* [Nature of Code Chapter 5: Physics Libraries](http://natureofcode.com/book/chapter-5-physics-libraries/)
+* Box2D
+    * [Box2D web site](http://box2d.org/)
+    * [Videos 5.1 - 5.12](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6akvoNKE4GAxf6ZeBYoJ4uh)
+    * [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp05_libraries/box2d)
+    * [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp05_libraries/box2dweb)
+* Toxiclibs
+    * [toxiclibs](http://toxiclibs.org/)
+    * [toxiclibs.js]http://haptic-data.com/toxiclibsjs/
+    * [Videos 5.13 - 5.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6akvoNKE4GAxf6ZeBYoJ4uh)
+    * [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp05_libraries/toxiclibs)
+    * [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp05_libraries/toxiclibs)
+    * [The Making of Nokia Friends](https://vimeo.com/1472427)
+    * [Advanced Character Physics](http://www.gamasutra.com/resource_guide/20030121/jacobson_pfv.htm)
+* Bullet
+    * [bRigid Processing Library](http://www.lab-eds.org/bRigid)
+    * [ammo.js Javascript port](https://github.com/kripken/ammo.js/)
+    * [simple 3d box demo](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp5_physicslibraries/bRigid_jBullet)
