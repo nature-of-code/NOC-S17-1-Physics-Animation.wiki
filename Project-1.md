@@ -1,6 +1,4 @@
-## Project: Step 1
-
-### Due Tuesday/Wednesday Feb 28/March 1
+## Due Tuesday/Wednesday Feb 28/March 1
 
 Now is the time to take the concepts and apply them to a project idea. The project can be anything that builds off of or is inspired by the concepts we've covered this first half of the semester (motion and physics). It can simply be an experiment inspired by the concepts from this course. Or it can be a piece of a larger project you are building for another context (thesis, another class, etc.).  You should also feel free to think non-traditionally, i.e. your project need not be a Processing or p5.js sketch.
 
