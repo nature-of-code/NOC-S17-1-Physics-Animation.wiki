@@ -21,7 +21,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Danni -
 * Dong Chan -
 * Ji Young -
-* Pilar -
+* Pilar - [Outsourced identity](http://itp.pilargomezruiz.com/2017/02/23/noc-final-project-idea-outsourced-identity/)
 * Michael - 
 * Nicola -
 * Oriana - 
