@@ -27,7 +27,7 @@ Friday, Feb 24 both classes will meet 12pm-3pm to go over how physics engines wo
     * [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp05_libraries/toxiclibs)
     * [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp05_libraries/toxiclibs)
     * [The Making of Nokia Friends](https://vimeo.com/1472427)
-    * [Advanced Character Physics](http://www.gamasutra.com/resource_guide/20030121/jacobson_pfv.htm)
+    * [Advanced Character Physics](http://www.gamasutra.com/resource_guide/20030121/jacobson_pfv.htm), [PDF](http://www.cs.cmu.edu/afs/cs/academic/class/15462-s13/www/lec_slides/Jakobsen.pdf)
 * Bullet
     * [bRigid Processing Library](http://www.lab-eds.org/bRigid)
     * [ammo.js Javascript port](https://github.com/kripken/ammo.js/)
