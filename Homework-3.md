@@ -59,7 +59,7 @@
 * Ella -
 * Grau -
 * Jinhee -
-* Diana -
+* Diana -[Blog] (http://kyungana.com/2017/02/21/week3_gravity/)
 * Manning - 
 * Miao - [Rush Hour] (http://thebookofshaders.com/edit.php?log=170214232751)
 * Pan - [rotation] (http://thebookofshaders.com/edit.php?log=170215045828)
