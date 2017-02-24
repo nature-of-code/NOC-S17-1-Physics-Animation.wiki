@@ -40,7 +40,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Alex - 
 * Anne - 
 * Corbin -
-* Daniel - 
+* Daniel - [drawing physics](http://danielsilber-baker.com/noc_physics_drawing/)
 * Ella -
 * Grau -
 * Jinhee -
