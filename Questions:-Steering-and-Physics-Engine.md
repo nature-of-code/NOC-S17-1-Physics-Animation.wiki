@@ -18,13 +18,13 @@ Friday, Feb 24 both classes will meet 12pm-3pm to go over how physics engines wo
 * Box2D
     * [Box2D web site](http://box2d.org/)
     * [Videos 5.1 - 5.12](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6akvoNKE4GAxf6ZeBYoJ4uh)
-    * [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp05_libraries/box2d)
+    * [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp05_physicslibraries/box2d)
     * [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp05_libraries/box2d-html5)
 * Toxiclibs
     * [toxiclibs](http://toxiclibs.org/)
     * [toxiclibs.js](http://haptic-data.com/toxiclibsjs/)
     * [Videos 5.13 - 5.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6akvoNKE4GAxf6ZeBYoJ4uh)
-    * [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp05_libraries/toxiclibs)
+    * [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp05_physicslibraries/toxiclibs)
     * [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp05_libraries/toxiclibs)
     * [The Making of Nokia Friends](https://vimeo.com/1472427)
     * [Advanced Character Physics](http://www.gamasutra.com/resource_guide/20030121/jacobson_pfv.htm), [PDF](http://www.cs.cmu.edu/afs/cs/academic/class/15462-s13/www/lec_slides/Jakobsen.pdf)
