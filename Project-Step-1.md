@@ -49,7 +49,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Miao -
 * Pan -
 * Paula - 
-* Steven - 
+* Steven - [Spring Force Strings / Final Project Idea](http://stevenraysimon.com/itp/natureCode.html)
 * Shelley - 
 * Tong -
 * Teresa -
