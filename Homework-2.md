@@ -60,7 +60,7 @@
 ### Post your work - Tuesday Section!
 * Aaron -
 * Ada - [Particles and Attractors](https://adazhaoblog.wordpress.com/category/nature-of-code/)
-* Daniella - 
+* Daniella - [symmetry](https://alpha.editor.p5js.org/full/ry6ERF87x)
 * Danni - [mesh](https://alpha.editor.p5js.org/dannihuang/sketches/ByLFzzU_x)
 * Dong Chan - 
 * Ji Young - [Black Snakes] (http://alpha.editor.p5js.org/full/Hyv050Idx)
