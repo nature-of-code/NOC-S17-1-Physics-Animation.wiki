@@ -22,7 +22,7 @@ Friday, Feb 24 both classes will meet 12pm-3pm to go over how physics engines wo
     * [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp05_libraries/box2d-html5)
 * Toxiclibs
     * [toxiclibs](http://toxiclibs.org/)
-    * [toxiclibs.js]http://haptic-data.com/toxiclibsjs/
+    * [toxiclibs.js](http://haptic-data.com/toxiclibsjs/)
     * [Videos 5.13 - 5.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6akvoNKE4GAxf6ZeBYoJ4uh)
     * [Processing examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp05_libraries/toxiclibs)
     * [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp05_libraries/toxiclibs)
