@@ -33,7 +33,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Zhuoxi - [Project Step 1](http://sublime-sense.com/nature-of-code/project-step-1/538/)
 * Jade - 
 * Mint - [Idea](http://www.worayalab.com/trash-cyclones), [Experiment Sketches](http://www.worayalab.com/magic-windows/)
-* Yeseul - 
+* Yeseul - [Project Idea] (http://yeseul-itp.tumblr.com/post/157813147607/pizza-itp)
 * Jamal -
 
 ### Post your work - Wednesday Section! 
