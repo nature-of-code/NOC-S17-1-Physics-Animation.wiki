@@ -20,7 +20,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Daniella - [unlearning machine](http://www.0oda.com/ideas-2/)
 * Danni - [Wave Study] (http://www.dannihuang.com/2017/02/28/wave-study_noc/)
 * Dong Chan -
-* Ji Young -
+* Ji Young - [Bounce and Explode] (http://www.jiyoungchun.com/2017/02/28/nature-of-code-bounce-and-explode/)
 * Pilar - [Outsourced identity](http://itp.pilargomezruiz.com/2017/02/23/noc-final-project-idea-outsourced-identity/)
 * Michael - 
 * Nicola -
