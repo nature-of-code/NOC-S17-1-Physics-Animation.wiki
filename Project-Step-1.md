@@ -18,7 +18,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Aaron - [Planetarium!] (http://www.aaronparsekian.com/?p=722)
 * Ada - [Wind Everywhere](https://adazhaoblog.wordpress.com/2017/02/26/wind_proposal/)
 * Daniella - 
-* Danni -
+* Danni - [Wave Study] (http://www.dannihuang.com/2017/02/28/wave-study_noc/)
 * Dong Chan -
 * Ji Young -
 * Pilar - [Outsourced identity](http://itp.pilargomezruiz.com/2017/02/23/noc-final-project-idea-outsourced-identity/)
