@@ -28,7 +28,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Seunghwan -
 * Tiri -
 * Utsav - 
-* Yun - [Tenacious Creature](http://www.seetheunseen.xyz/2017/02/20/tc/)[source code] (https://alpha.editor.p5js.org/yunchoi/sketches/BytWrOf5l)
+* Yun - [Tenacious Creature](http://www.seetheunseen.xyz/2017/02/20/tc/), [Source Code] (https://alpha.editor.p5js.org/yunchoi/sketches/BytWrOf5l)
 * Yuqiao -
 * Zhuoxi -
 * Jade - 
