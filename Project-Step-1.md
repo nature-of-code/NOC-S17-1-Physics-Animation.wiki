@@ -16,7 +16,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 
 ### Post your work - Tuesday Section!
 * Aaron -
-* Ada -
+* Ada - [Wind Everywhere](https://adazhaoblog.wordpress.com/2017/02/26/wind_proposal/)
 * Daniella - 
 * Danni -
 * Dong Chan -
