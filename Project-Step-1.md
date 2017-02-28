@@ -48,7 +48,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Manning - 
 * Miao -
 * Pan -
-* Paula - 
+* Paula - [Ground & Underground Story] ( http://www.paulaleonvendagar.com/2017/02/24/nature-of-code_-final-project/ )
 * Steven - [Spring Force Strings / Final Project Idea](http://stevenraysimon.com/itp/natureCode.html)
 * Shelley - 
 * Tong -
