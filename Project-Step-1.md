@@ -17,7 +17,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 ### Post your work - Tuesday Section!
 * Aaron - [Planetarium!] (http://www.aaronparsekian.com/?p=722)
 * Ada - [Wind Everywhere](https://adazhaoblog.wordpress.com/2017/02/26/wind_proposal/)
-* Daniella - 
+* Daniella - [unlearning machine](http://www.0oda.com/ideas-2/)
 * Danni - [Wave Study] (http://www.dannihuang.com/2017/02/28/wave-study_noc/)
 * Dong Chan -
 * Ji Young -
