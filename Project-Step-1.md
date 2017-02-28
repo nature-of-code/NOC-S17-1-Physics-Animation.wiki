@@ -53,5 +53,5 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Shelley - 
 * Tong -
 * Teresa -
-* Luqian -
+* Luqian -[Final Project](http://alpha.editor.p5js.org/LuqianChen/sketches/r13w5Qzcl)
 * Yueping -
