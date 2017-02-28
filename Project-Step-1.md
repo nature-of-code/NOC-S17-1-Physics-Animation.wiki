@@ -30,7 +30,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Utsav - 
 * Yun - [Tenacious Creature](http://www.seetheunseen.xyz/2017/02/20/tc/), [Source Code] (https://alpha.editor.p5js.org/yunchoi/sketches/BytWrOf5l)
 * Yuqiao -
-* Zhuoxi -
+* Zhuoxi - (http://sublime-sense.com/nature-of-code/project-step-1/538/)
 * Jade - 
 * Mint - [Idea](http://www.worayalab.com/trash-cyclones), [Experiment Sketches](http://www.worayalab.com/magic-windows/)
 * Yeseul - 
