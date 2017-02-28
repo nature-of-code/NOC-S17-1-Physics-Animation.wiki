@@ -32,7 +32,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Yuqiao -
 * Zhuoxi -
 * Jade - 
-* Mint - 
+* Mint - [Idea](http://www.worayalab.com/trash-cyclones), [Experiment Sketches](http://www.worayalab.com/magic-windows/)
 * Yeseul - 
 * Jamal -
 
