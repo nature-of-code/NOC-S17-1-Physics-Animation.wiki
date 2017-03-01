@@ -44,7 +44,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Ella -
 * Grau -
 * Jinhee -
-* Diana -
+* Diana - [Alive Poster] (http://kyungana.com/2017/03/01/final-proposer/)
 * Manning - 
 * Miao -
 * Pan -
