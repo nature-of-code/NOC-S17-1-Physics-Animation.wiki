@@ -45,7 +45,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Grau -
 * Jinhee -
 * Diana - [Alive Poster] (http://kyungana.com/2017/03/01/final-proposer/)
-* Manning - 
+* Manning - ［Tails！］（http://www.manningqu.com/2017/03/01/tails-idea-proposal/）
 * Miao -
 * Pan -
 * Paula - [Ground & Underground Story] ( http://www.paulaleonvendagar.com/2017/02/24/nature-of-code_-final-project/ )
