@@ -37,7 +37,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Jamal -
 
 ### Post your work - Wednesday Section! 
-* Alex - 
+* Alex - [Weather and Park Factors] (http://www.alexfast.net/2017/02/19/park-factor/)
 * Anne - 
 * Corbin -
 * Daniel - [drawing physics](http://danielsilber-baker.com/noc_physics_drawing/)
