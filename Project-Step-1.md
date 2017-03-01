@@ -54,4 +54,4 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Tong - [2D wormhole] (http://www.xitongxu.com/2017/03/01/noc-proposal/)
 * Teresa -[Underwater] (http://www.tianrandesign.com/2017/03/01/nature-of-code_final-proposal/)
 * Luqian -[Final Project](http://alpha.editor.p5js.org/LuqianChen/sketches/r13w5Qzcl)
-* Yueping -
+* Yueping -[Patterns] (https://wordpress.com/post/yuepingwang.wordpress.com/615)
