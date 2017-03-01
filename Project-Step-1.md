@@ -49,7 +49,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Miao -
 * Pan -
 * Paula - [Ground & Underground Story] ( http://www.paulaleonvendagar.com/2017/02/24/nature-of-code_-final-project/ )
-* Steven - [Spring Force Strings / Final Project Idea](http://stevenraysimon.com/itp/natureCode.html) [P5 Gif](https://alpha.editor.p5js.org/stevenraysimon/sketches/BJSZYKSWl)
+* Steven - [Spring Force Strings / Final Project Idea](http://stevenraysimon.com/itp/natureCode.html).....[P5 Gif](https://alpha.editor.p5js.org/stevenraysimon/sketches/BJSZYKSWl)
 * Shelley - 
 * Tong - [2D wormhole] (http://www.xitongxu.com/2017/03/01/noc-proposal/)
 * Teresa -[Underwater] (http://www.tianrandesign.com/2017/03/01/nature-of-code_final-proposal/)
