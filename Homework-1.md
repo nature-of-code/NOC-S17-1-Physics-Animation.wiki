@@ -58,7 +58,7 @@
 ### Post your work - Wednesday Section!
 * Alex - [That's So Random](http://www.alexfast.net/category/nature-of-code/)
 * Anne - [Wandering Button](http://annekgoodfriend.com/category/nature-of-code/)
-* Corbin -
+* Corbin - [PLEASE PLAY!] (http://stevejr.net/metallica_please_just_play/)
 * Daniel -[documentation](http://www.danielsilber-baker.com/nature-of-code-1-0-the-reality-making-machine/) and [just the thing](http://danielsilber-baker.com/noc_RealityMachine/)
 * Ella -
 * Grau -
