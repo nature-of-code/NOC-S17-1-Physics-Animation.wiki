@@ -13,6 +13,40 @@
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of room 50, please indicate below.
 
-# Tuesday
+### Post your work - Tuesday Section!
+* Danni,Yuqiao -
+* Yun -
+* Tiri -
+* Aaron -
+* Dong Chan -
+* Michael -
+* Oriana -
+* Yeseul -
+* Pilar -
+* Ji Young -
+* Zhuoxi -
+* Nicola -
+* Utsav -
+* Jamal -
+* Ada -
+* Daniella -
 
-# Wednesday
+### Post your work - Wednesday Section! 
+* Corbin -
+* Manning -
+* Mint -
+* Diana -
+* Daniel -
+* Ella -
+* Miao -
+* Pan -
+* Jinhee -
+* Grau -
+* Teresa -
+* Tong -
+* Luqian -
+* Shelley -
+* Yueping -
+* Anne -
+* Steven -
+* Alex -
