@@ -44,7 +44,7 @@
 * Daniel -[documentation](http://www.danielsilber-baker.com/nature-of-code-hw2/) and [just the thing (needs chrome to use audio input)](https://alpha.editor.p5js.org/full/BkGCT9Xue)
 * Ella -
 * Grau -
-* Jinhee -
+* Jinhee - [blog](http://www.jinheeahn.com/2017/03/06/week2-acceleration/)
 * Diana -[Blog](http://kyungana.com/2017/02/08/week3_vectors-and-forces/)
 * Manning - [Green Light](http://alpha.editor.p5js.org/horizonqu/sketches/H1ylTO9Kl)
 * Miao -
