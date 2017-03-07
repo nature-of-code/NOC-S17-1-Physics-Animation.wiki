@@ -26,7 +26,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Nicola -
 * Oriana - 
 * Seunghwan -
-* Tiri -
+* Tiri - [Instrument of Code](http://xxx.tiri.xxx/instrument-of-code/)
 * Utsav - 
 * Yun - [Tenacious Creature](http://www.seetheunseen.xyz/2017/02/20/tc/), [Source Code] (https://alpha.editor.p5js.org/yunchoi/sketches/BytWrOf5l)
 * Yuqiao -
