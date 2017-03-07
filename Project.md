@@ -25,7 +25,6 @@
 * Ji Young -
 * Yun - [Tenacious Creature](http://www.seetheunseen.xyz/2017/02/20/tc/), [Source Code](https://github.com/NYUNN/Tenacious-Creature/blob/master/sketch.js)
 * Zhuoxi -
-* Nicola -
 * Utsav -
 * Jamal -
 * Ada -
