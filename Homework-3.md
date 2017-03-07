@@ -80,9 +80,7 @@
 * Ji Young - [Circle] (https://alpha.editor.p5js.org/full/r1ObXEgKl), [Blog Post](http://www.jiyoungchun.com/2017/02/14/nature-of-code-circle/)
 * Pilar -[Simple sine wave with squares](http://itp.pilargomezruiz.com/2017/02/14/simple-sine-wave/)
 * Michael - 
-* Nicola -
 * Oriana - 
-* Seunghwan -
 * Tiri - [polar flower](http://alpha.editor.p5js.org/Tiri/sketches/H1c5jFgKx)
 * Utsav - [Polar rose experiment] (http://www.utsavchadha.com/2017/03/04/polar-rose-contraption/)
 * Yun - [Circular Moving Objects] (http://seetheunseen.xyz/2017/natureofcode/week3/index.html)
