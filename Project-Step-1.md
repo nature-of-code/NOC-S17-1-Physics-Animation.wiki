@@ -23,9 +23,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Ji Young - [Bounce and Explode] (http://www.jiyoungchun.com/2017/02/28/nature-of-code-bounce-and-explode/)
 * Pilar - [Outsourced identity](http://itp.pilargomezruiz.com/2017/02/23/noc-final-project-idea-outsourced-identity/)
 * Michael - 
-* Nicola -
 * Oriana - 
-* Seunghwan -
 * Tiri - [Instrument of Code](http://xxx.tiri.xxx/instrument-of-code/)
 * Utsav - 
 * Yun - [Tenacious Creature](http://www.seetheunseen.xyz/2017/02/20/tc/), [Source Code] (https://alpha.editor.p5js.org/yunchoi/sketches/BytWrOf5l)
