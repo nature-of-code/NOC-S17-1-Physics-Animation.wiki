@@ -19,7 +19,7 @@
 * Aaron -
 * Dong Chan -
 * Michael -
-* Oriana - [Portal] (https://alpha.editor.p5js.org/full/H1uFhSscg)
+* Oriana - [Portal blog post] (http://www.orianan.com/2017/03/07/portal/) [Portal p5] (https://alpha.editor.p5js.org/full/H1uFhSscg)
 * Yeseul -
 * Pilar - [Outsourced Identity](http://itp.pilargomezruiz.com/2017/02/23/noc-final-project-idea-outsourced-identity/)
 * Ji Young -
