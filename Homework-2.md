@@ -66,10 +66,7 @@
 * Ji Young - [Black Snakes] (http://alpha.editor.p5js.org/full/Hyv050Idx)
 * Pilar - [Siamese Deer Squabble](http://itp.pilargomezruiz.com/2017/02/07/siamese-deer-squabble/)
 * Michael - [Wind and Gravity](http://alpha.editor.p5js.org/mgs/sketches/ryBgD8vue)
-* Nicola -
 * Oriana - [http://alpha.editor.p5js.org/full/Sk3YFeI9x]
-* Paula - 
-* Seunghwan -
 * Tiri - [Firework](http://alpha.editor.p5js.org/Tiri/sketches/rktoOEvux)
 * Utsav - [Moving Mandala](http://www.utsavchadha.com/2017/02/07/moving-mandala/)
 * Yun - [Leaves and Drops] (https://alpha.editor.p5js.org/yunchoi/sketches/ryz0ToIOx)
