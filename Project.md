@@ -16,7 +16,7 @@
 ### Post your work - Tuesday Section!
 * Danni,Yuqiao -
 * Yun -
-* Tiri -
+* Tiri - [Instrument of Code](http://xxx.tiri.xxx/instrument-of-code/) , [link to code](https://drive.google.com/drive/folders/0B1Bax0-_UGYYVnhlcV9ORGxWUWc?usp=sharing)
 * Aaron -
 * Dong Chan -
 * Michael -
