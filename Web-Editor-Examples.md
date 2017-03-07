@@ -65,6 +65,12 @@
 * [5.7: Spinning Windmill](http://alpha.editor.p5js.org/natureofcode/sketches/rJk9tjQ_e)
 * [5.8: MouseJoint demonstration](http://alpha.editor.p5js.org/natureofcode/sketches/Bysr9jXOl)
 * [5.9: CollisionListening](http://alpha.editor.p5js.org/natureofcode/sketches/SyE0cs7dg)
+* [5.10: Simple Spring](http://alpha.editor.p5js.org/natureofcode/sketches/ryST6jXux)
+* [5.11: Soft swinging pendulum](http://alpha.editor.p5js.org/natureofcode/sketches/rJ6lo5h5e)
+* [5.12: Cluster](http://alpha.editor.p5js.org/natureofcode/sketches/BJodi935g)
+* [5.13: Attraction/Repulsion](http://alpha.editor.p5js.org/natureofcode/sketches/rk8Rs53qx)
+* [5.14: Blob](http://alpha.editor.p5js.org/natureofcode/sketches/B1Iy2929x)
+
 
 ## Chapter 6: Autonomous Agents
 * [6.1: Seeking a target](http://alpha.editor.p5js.org/natureofcode/sketches/r1imr2mdx)
