@@ -72,4 +72,3 @@
 * Yun - [Leaves and Drops] (https://alpha.editor.p5js.org/yunchoi/sketches/ryz0ToIOx)
 * Yuqiao -[star cloud](https://alpha.editor.p5js.org/YuqiaoQin/sketches/SyFaITU_g)
 * Zhuoxi -
-* Jade - 
