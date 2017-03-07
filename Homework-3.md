@@ -58,7 +58,7 @@
 * Daniel - [physics controller](http://danielsilber-baker.com/physicsController/) - [the documentation](http://www.danielsilber-baker.com/nature_of_code-w3/)
 * Ella -
 * Grau -
-* Jinhee -
+* Jinhee - [blog](http://www.jinheeahn.com/2017/03/07/week3-pendulum/)
 * Diana -[Blog] (http://kyungana.com/2017/02/21/week3_gravity/)
 * Manning - 
 * Miao - [Rush Hour] (http://thebookofshaders.com/edit.php?log=170214232751)
