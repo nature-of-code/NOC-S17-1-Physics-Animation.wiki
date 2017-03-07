@@ -15,7 +15,6 @@
 
 ### Post your work - Tuesday Section!
 * Danni,Yuqiao -
-* Yun - [Tenacious Creature](http://www.seetheunseen.xyz/2017/02/20/tc/),[Source Code](https://github.com/NYUNN/Tenacious-Creature/blob/master/sketch.js)
 * Tiri - [Instrument of Code](http://xxx.tiri.xxx/instrument-of-code/) , [link to code](https://drive.google.com/drive/folders/0B1Bax0-_UGYYVnhlcV9ORGxWUWc?usp=sharing)
 * Aaron -
 * Dong Chan -
@@ -29,6 +28,7 @@
 * Utsav -
 * Jamal -
 * Ada -
+* Yun - [Tenacious Creature](http://www.seetheunseen.xyz/2017/02/20/tc/) ,[Source Code](https://github.com/NYUNN/Tenacious-Creature/blob/master/sketch.js)
 * Daniella -
 
 ### Post your work - Wednesday Section! 
