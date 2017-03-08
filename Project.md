@@ -42,7 +42,7 @@ Little late this morning! My train is very slow, but I am on my way!!
 * Pan -
 * Jinhee -
 * Grau -
-* Teresa -[Sea World](https://alpha.editor.p5js.org/tianrandesign/sketches/HJDzRdWKx)
+* Teresa -[Sea World](https://alpha.editor.p5js.org/tianrandesign/sketches/HJDzRdWKx)[Blog](http://www.tianrandesign.com/2017/03/01/nature-of-code_final-proposal/)
 * Tong -
 * Luqian -
 * Shelley -
