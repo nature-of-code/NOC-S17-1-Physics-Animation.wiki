@@ -31,21 +31,21 @@
 * Daniella -
 
 ### Post your work - Wednesday Section! 
-* Corbin - [World's Greatest Drawing Tool] (http://stevejr.net/thisismyparty_FINAL_official/) [World's Greatest graffiti Tool] (http://stevejr.net/thisismyparty_FINAL_official%203/) [World's Greatest graffiti Tool, but bigger] (http://stevejr.net/thisismyparty_FINAL_officiagraffitil_/)  
+* Corbin - [World's Greatest Drawing Tool](http://stevejr.net/thisismyparty_FINAL_official/) [World's Greatest graffiti Tool](http://stevejr.net/thisismyparty_FINAL_official%203/) [World's Greatest graffiti Tool, but bigger](http://stevejr.net/thisismyparty_FINAL_officiagraffitil_/)  
 * Manning -
 * Mint -
 * Diana -
 * Daniel -[the thing](http://danielsilber-baker.com/noc_final/) : [documentation coming!]()
-* Ella -
+* Paula -
 * Miao -
 * Pan -
 * Jinhee -
 * Grau -
 * Teresa -[Sea World](https://alpha.editor.p5js.org/tianrandesign/sketches/HJDzRdWKx)[Blog](http://www.tianrandesign.com/2017/03/01/nature-of-code_final-proposal/)
-* Tong - [WORMHOLE] (http://www.xitongxu.com/2017/03/08/wormhole/)
+* Tong - [WORMHOLE](http://www.xitongxu.com/2017/03/08/wormhole/)
 * Luqian -
 * Shelley -
 * Yueping -
 * Anne - [DOMphysics](https://annekgoodfriend.github.io/DOMphysics/)
-* Steven - [Interactive Storybook Games](http://stevenraysimon.com/itp/natureCode.html)    [Finished Book](http://stevensimon-portfolio.com/kodi.html)
-* Alex -[Final Code] (http://www.alexfast.net/2017/03/07/nature-of-code-final/)
+* Steven - [Interactive Storybook Games](http://stevenraysimon.com/itp/natureCode.html), [Finished Book(http://stevensimon-portfolio.com/kodi.html)
+* Alex -[Final Code](http://www.alexfast.net/2017/03/07/nature-of-code-final/)
