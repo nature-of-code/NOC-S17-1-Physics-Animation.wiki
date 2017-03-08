@@ -47,5 +47,5 @@
 * Shelley -
 * Yueping -
 * Anne - [DOMphysics](https://annekgoodfriend.github.io/DOMphysics/)
-* Steven - [Interactive Storybook Games](http://stevenraysimon.com/itp/natureCode.html), [Finished Book(http://stevensimon-portfolio.com/kodi.html)
+* Steven - [Interactive Storybook Games](http://stevenraysimon.com/itp/natureCode.html), [Finished Book](http://stevensimon-portfolio.com/kodi.html)
 * Alex -[Final Code](http://www.alexfast.net/2017/03/07/nature-of-code-final/)
