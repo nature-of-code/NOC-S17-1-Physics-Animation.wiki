@@ -34,7 +34,7 @@
 * Corbin - [World's Greatest Drawing Tool](http://stevejr.net/thisismyparty_FINAL_official/) [World's Greatest graffiti Tool](http://stevejr.net/thisismyparty_FINAL_official%203/) [World's Greatest graffiti Tool, but bigger](http://stevejr.net/thisismyparty_FINAL_officiagraffitil_/)  
 * Manning -
 * Mint -
-* Diana -
+* Diana -[Blog](http://kyungana.com/2017/03/08/alive-poster_final/)
 * Daniel -[the thing](http://danielsilber-baker.com/noc_final/) : [documentation coming!]()
 * Paula -
 * Miao -
