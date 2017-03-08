@@ -36,7 +36,7 @@ Little late this morning! My train is very slow, but I am on my way!!
 * Manning -
 * Mint -
 * Diana -
-* Daniel -(the thing)[http://danielsilber-baker.com/noc_final/] : (documentation coming!)[]
+* Daniel -[the thing](http://danielsilber-baker.com/noc_final/) : [documentation coming!]()
 * Ella -
 * Miao -
 * Pan -
