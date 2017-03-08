@@ -31,7 +31,8 @@
 * Daniella -
 
 ### Post your work - Wednesday Section! 
-* Corbin - [World's Great Drawing Tool] (http://stevejr.net/thisismyparty_FINAL_official/)
+* Corbin - [World's Great Drawing Tool] (http://stevejr.net/thisismyparty_FINAL_official/) im running a 
+Little late this morning! My train is very slow, but I am on my way!!
 * Manning -
 * Mint -
 * Diana -
