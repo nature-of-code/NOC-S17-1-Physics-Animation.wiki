@@ -42,7 +42,7 @@
 * Jinhee -
 * Grau -
 * Teresa -[Sea World](https://alpha.editor.p5js.org/tianrandesign/sketches/HJDzRdWKx)[Blog](http://www.tianrandesign.com/2017/03/01/nature-of-code_final-proposal/)
-* Tong -
+* Tong - [WORMHOLE] (http://www.xitongxu.com/2017/03/08/wormhole/)
 * Luqian -
 * Shelley -
 * Yueping -
