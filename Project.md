@@ -17,7 +17,7 @@
 * Danni,Yuqiao -
 * Tiri - [The Nature of Tiri](http://xxx.tiri.xxx/the-nature-of-tiri/) , [link to code](https://drive.google.com/drive/folders/0B1Bax0-_UGYYVnhlcV9ORGxWUWc?usp=sharing)
 * Aaron -
-* Dong Chan -
+* Dong Chan - [YouTube Link](https://www.youtube.com/watch?v=Xf1-q1vOzGQ)
 * Michael -
 * Oriana - [Portal blog post] (http://www.orianan.com/2017/03/07/portal/) [Portal p5] (https://alpha.editor.p5js.org/full/H1uFhSscg)
 * Yeseul -
