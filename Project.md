@@ -24,7 +24,7 @@
 * Pilar - [Outsourced Identity](http://itp.pilargomezruiz.com/2017/02/23/noc-final-project-idea-outsourced-identity/)
 * Ji Young -
 * Yun - [Tenacious Creature](http://www.seetheunseen.xyz/2017/02/20/tc/), [Source Code](https://github.com/NYUNN/Tenacious-Creature/blob/master/sketch.js)
-* Zhuoxi -
+* Zhuoxi - [blog post with documentation, slides, and running demo](http://sublime-sense.com/nature-of-code/final-project-interactive-itp-map/540/)
 * Utsav -
 * Jamal -
 * Ada -
