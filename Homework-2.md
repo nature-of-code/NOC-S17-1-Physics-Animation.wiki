@@ -70,4 +70,4 @@
 * Utsav - [Moving Mandala](http://www.utsavchadha.com/2017/02/07/moving-mandala/), [code] (https://github.com/utsavchadha/nature_of_code/tree/master/attraction_basic)
 * Yun - [Leaves and Drops] (https://alpha.editor.p5js.org/yunchoi/sketches/ryz0ToIOx)
 * Yuqiao -[star cloud](https://alpha.editor.p5js.org/YuqiaoQin/sketches/SyFaITU_g)
-* Zhuoxi -
+* Zhuoxi - [Hairdryer and balloons](https://alpha.editor.p5js.org/Zhuoxi/sketches/SyfB6LWsl)
