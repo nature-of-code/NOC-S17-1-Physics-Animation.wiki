@@ -85,7 +85,7 @@
 * Utsav - [Polar rose experiment] (http://www.utsavchadha.com/2017/03/04/polar-rose-contraption/), [Link to code] (https://github.com/utsavchadha/nature_of_code/tree/master/oscillators)
 * Yun - [Circular Moving Objects] (http://seetheunseen.xyz/2017/natureofcode/week3/index.html)
 * Yuqiao -
-* Zhuoxi -
+* Zhuoxi - [Homework 3](https://alpha.editor.p5js.org/Zhuoxi/sketches/Hk_s2P-jx)
 * Jade - 
 * Mint - [Flower try to Attract](http://alpha.editor.p5js.org/wboony/sketches/rk6cXlxKe), [Flower Pattern](http://alpha.editor.p5js.org/wboony/sketches/SJLf0ylYe)
 * Yeseul - [Still on the way to make a grid of springs...](https://www.flickr.com/gp/137961649@N04/0A4144)
