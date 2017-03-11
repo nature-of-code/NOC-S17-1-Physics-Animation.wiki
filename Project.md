@@ -27,7 +27,7 @@
 * Zhuoxi - [blog post with documentation, slides, and running demo](http://sublime-sense.com/nature-of-code/final-project-interactive-itp-map/540/)
 * Utsav - [Somnolent Listener] (http://www.utsavchadha.com/2017/03/11/somnolent-listener/), [Source Code] (https://github.com/utsavchadha/nature_of_code/tree/master/noc_final)
 * Jamal - [A Research Study] (http://jmcitp.tumblr.com/post/158239920623/i-used-daniel-shiffmans-walker-and-mover-examples)
-* Ada -
+* Ada - [Wind Everywhere] (https://adazhaoblog.wordpress.com/2017/03/06/wind-everywhere/)
 * Daniella -
 
 ### Post your work - Wednesday Section! 
