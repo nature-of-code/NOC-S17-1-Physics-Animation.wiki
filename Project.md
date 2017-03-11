@@ -14,7 +14,7 @@
 * If you are presenting outside of room 50, please indicate below.
 
 ### Post your work - Tuesday Section!
-* Danni,Yuqiao -
+* Danni,Yuqiao - [wave](http://www.dannihuang.com/category/itp/nature-of-code/)
 * Tiri - [The Nature of Tiri](http://xxx.tiri.xxx/the-nature-of-tiri/) , [link to code](https://drive.google.com/drive/folders/0B1Bax0-_UGYYVnhlcV9ORGxWUWc?usp=sharing)
 * Aaron -
 * Dong Chan - [YouTube Link](https://www.youtube.com/watch?v=Xf1-q1vOzGQ)
