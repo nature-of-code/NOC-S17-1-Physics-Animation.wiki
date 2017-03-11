@@ -37,7 +37,7 @@
 * Diana -[Blog](http://kyungana.com/2017/03/08/alive-poster_final/)
 * Daniel -[the thing](http://danielsilber-baker.com/noc_final/) : [documentation coming!]()
 * Paula -[https://github.com/pauvic/nature-of-code-final-project] [blog post:http://www.paulaleonvendagar.com/2017/03/11/final-project-underground/ ]
-* Miao -
+* Miao - [attempted fish](http://www.miao-tian.net/2017/03/11/the-attempted-fish/)
 * Pan -
 * Jinhee -
 * Grau -
