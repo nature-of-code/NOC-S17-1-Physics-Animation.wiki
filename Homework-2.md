@@ -50,7 +50,7 @@
 * Pan - [drop a ball](https://alpha.editor.p5js.org/pan8915/sketches/Syg1zLd_x)
 * Paula - (http://www.paulaleonvendagar.com/wp-admin/post.php?post=659&action=edit)
 * Steven - [Homework 2](http://stevenraysimon.com/itp/natureCode.html)
-* Mint - [Code](https://alpha.editor.p5js.org/wboony/sketches/rydEtsd_x)
+* Mint - [Code](https://alpha.editor.p5js.org/wboony/sketches/rydEtsd_x),[Blog](http://www.worayalab.com/nature-of-code/)
 * Shelley - [Force](http://www.shelleyhu.com/2017/02/08/week-2-force/)
 * Tong - [Chasing](http://www.xitongxu.com/2017/02/07/chasing-fires/)
 * Teresa -[Foraging](https://alpha.editor.p5js.org/tianrandesign/sketches/r1AyvGd_e)
