@@ -82,7 +82,7 @@
 * Michael - 
 * Oriana - 
 * Tiri - [polar flower](http://alpha.editor.p5js.org/Tiri/sketches/H1c5jFgKx)
-* Utsav - [Polar rose experiment] (http://www.utsavchadha.com/2017/03/04/polar-rose-contraption/)
+* Utsav - [Polar rose experiment] (http://www.utsavchadha.com/2017/03/04/polar-rose-contraption/), [Link to code] (https://github.com/utsavchadha/nature_of_code/tree/master/oscillators)
 * Yun - [Circular Moving Objects] (http://seetheunseen.xyz/2017/natureofcode/week3/index.html)
 * Yuqiao -
 * Zhuoxi -
