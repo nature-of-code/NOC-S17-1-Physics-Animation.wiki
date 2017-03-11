@@ -38,7 +38,7 @@
 * Daniel -[the thing](http://danielsilber-baker.com/noc_final/) : [documentation coming!]()
 * Paula -[https://github.com/pauvic/nature-of-code-final-project] [blog post:http://www.paulaleonvendagar.com/2017/03/11/final-project-underground/ ]
 * Miao - [attempted fish](http://www.miao-tian.net/2017/03/11/the-attempted-fish/)
-* Pan -
+* Pan -[playful text](http://www.panpanstudio.com/2017/03/11/nature-of-code-project/)
 * Jinhee -
 * Grau -
 * Teresa -[Sea World](https://alpha.editor.p5js.org/tianrandesign/sketches/HJDzRdWKx)[Blog](http://www.tianrandesign.com/2017/03/01/nature-of-code_final-proposal/)
