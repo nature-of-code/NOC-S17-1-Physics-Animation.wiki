@@ -32,7 +32,7 @@
 
 ### Post your work - Wednesday Section! 
 * Corbin - [World's Greatest Drawing Tool](http://stevejr.net/thisismyparty_FINAL_official/) [World's Greatest graffiti Tool](http://stevejr.net/thisismyparty_FINAL_official%203/) [World's Greatest graffiti Tool, but bigger](http://stevejr.net/thisismyparty_FINAL_officiagraffitil_/)  
-* Manning - [Code](https://alpha.editor.p5js.org/horizonqu/sketches/BkECXjacl)
+* Manning - [Code](https://alpha.editor.p5js.org/horizonqu/sketches/BkECXjacl) [Documation coming]
 * Mint -
 * Diana -[Blog](http://kyungana.com/2017/03/08/alive-poster_final/)
 * Daniel -[the thing](http://danielsilber-baker.com/noc_final/) : [documentation coming!]()
