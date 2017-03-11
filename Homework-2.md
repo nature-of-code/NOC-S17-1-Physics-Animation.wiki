@@ -42,7 +42,6 @@
 * Anne - [Button Bounce](https://alpha.editor.p5js.org/AnneKGoodfriend/sketches/H1wZB-r_g), [Click to Grow](https://alpha.editor.p5js.org/AnneKGoodfriend/sketches/rkkaDWHOe), [Many Bouncing Buttons](https://alpha.editor.p5js.org/AnneKGoodfriend/sketches/H1gBXXBOg)
 * Corbin - [click around] (http://stevejr.net/AHOUSEDIVIDED/NOC_homework_week2/index.html)
 * Daniel -[documentation](http://www.danielsilber-baker.com/nature-of-code-hw2/) and [just the thing (needs chrome to use audio input)](https://alpha.editor.p5js.org/full/BkGCT9Xue)
-* Ella -
 * Grau -
 * Jinhee - [blog](http://www.jinheeahn.com/2017/03/06/week2-acceleration/)
 * Diana -[Blog](http://kyungana.com/2017/02/08/week3_vectors-and-forces/)
