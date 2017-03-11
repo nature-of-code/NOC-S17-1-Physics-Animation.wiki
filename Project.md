@@ -36,7 +36,7 @@
 * Mint -
 * Diana -[Blog](http://kyungana.com/2017/03/08/alive-poster_final/)
 * Daniel -[the thing](http://danielsilber-baker.com/noc_final/) : [documentation coming!]()
-* Paula -
+* Paula -[https://github.com/pauvic/nature-of-code-final-project] [blog post: ]
 * Miao -
 * Pan -
 * Jinhee -
