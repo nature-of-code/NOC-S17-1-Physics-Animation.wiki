@@ -43,7 +43,7 @@
 * Grau -
 * Teresa -[Sea World](https://alpha.editor.p5js.org/tianrandesign/sketches/HJDzRdWKx)[Blog](http://www.tianrandesign.com/2017/03/01/nature-of-code_final-proposal/)
 * Tong - [WORMHOLE](http://www.xitongxu.com/2017/03/08/wormhole/)
-* Luqian -
+* Luqian - [World in Grids](http://www.chenluqian.com/2017/03/11/word-in-code/)
 * Shelley -
 * Yueping -
 * Anne - [DOMphysics](https://annekgoodfriend.github.io/DOMphysics/)
