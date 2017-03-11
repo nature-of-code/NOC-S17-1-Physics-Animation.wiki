@@ -86,6 +86,6 @@
 * Utsav - [Celestial entities] (http://www.utsavchadha.com/2017/02/01/week-1/) - [Comet code] (https://alpha.editor.p5js.org/utsav/sketches/BJFF1ldux), [Galaxy code] (https://alpha.editor.p5js.org/utsav/sketches/HyMef_P_l), [Abyss code] (https://alpha.editor.p5js.org/utsav/sketches/SkMRS_POe)
 * Yun - [3D RandomWalker] (http://seetheunseen.xyz/natureofcode/week1/lines_drawing.html), [Source Code] (https://codepen.io/YUNNN/pen/EZoMqE?editors=0010) - Animation is not showing
 * Yuqiao -[cross](https://alpha.editor.p5js.org/YuqiaoQin/sketches/BJO0V9awe)
-* Zhuoxi - [random walker](https://alpha.editor.p5js.org/Zhuoxi/sketches/BJv2rLWjg)
+* Zhuoxi - [Random walker](https://alpha.editor.p5js.org/Zhuoxi/sketches/BJv2rLWjg)
 * Jade - [Flung out of space] (http://alpha.editor.p5js.org/full/Syuhw5awl), [Code] (http://alpha.editor.p5js.org/Jade/sketches/Syuhw5awl)
 * Yeseul - [Different Frequencies] (http://yeseul-itp.tumblr.com/tagged/natureofcode)
