@@ -60,7 +60,6 @@
 * Anne - [Wandering Button](http://annekgoodfriend.com/category/nature-of-code/)
 * Corbin - [PLEASE PLAY!] (http://stevejr.net/metallica_please_just_play/)
 * Daniel -[documentation](http://www.danielsilber-baker.com/nature-of-code-1-0-the-reality-making-machine/) and [just the thing](http://danielsilber-baker.com/noc_RealityMachine/)
-* Ella -
 * Grau -
 * Jinhee - [blog](http://www.jinheeahn.com/2017/03/06/week1-random-and-noise-function/)
 * Diana - [Blog](http://kyungana.com/2017/02/01/random-gaussian/)
@@ -80,7 +79,6 @@
 * Danni - (https://alpha.editor.p5js.org/dannihuang/sketches/SJ5ob10Px)
 * Dong Chan - [Random Mosaic](https://alpha.editor.p5js.org/full/B1kvASpPl) - [Code](https://alpha.editor.p5js.org/doulcks/sketches/B1kvASpPl)
 * Ji Young -[Circular Grid] (https://alpha.editor.p5js.org/full/HJJKrulYl)
-* Kritchaya -
 * Pilar -[Firefly lovers] (http://itp.pilargomezruiz.com/2017/01/31/w1-firefly-lovers/)
 * Michael - [randomWalkerLand](http://alpha.editor.p5js.org/mgs/sketches/r1RhIxvOg)
 * Oriana - (https://alpha.editor.p5js.org/Oriana/sketches/rkTHLQADe)
