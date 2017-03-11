@@ -68,7 +68,7 @@
 * Michael - [Wind and Gravity](http://alpha.editor.p5js.org/mgs/sketches/ryBgD8vue)
 * Oriana - [http://alpha.editor.p5js.org/full/Sk3YFeI9x]
 * Tiri - [Firework](http://alpha.editor.p5js.org/Tiri/sketches/rktoOEvux)
-* Utsav - [Moving Mandala](http://www.utsavchadha.com/2017/02/07/moving-mandala/)
+* Utsav - [Moving Mandala](http://www.utsavchadha.com/2017/02/07/moving-mandala/), [code] (https://github.com/utsavchadha/nature_of_code/tree/master/attraction_basic)
 * Yun - [Leaves and Drops] (https://alpha.editor.p5js.org/yunchoi/sketches/ryz0ToIOx)
 * Yuqiao -[star cloud](https://alpha.editor.p5js.org/YuqiaoQin/sketches/SyFaITU_g)
 * Zhuoxi -
