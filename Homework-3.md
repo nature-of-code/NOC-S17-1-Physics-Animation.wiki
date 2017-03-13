@@ -57,7 +57,7 @@
 * Corbin - [sounds spin] (http://stevejr.net/Peace/)
 * Daniel - [physics controller](http://danielsilber-baker.com/physicsController/) - [the documentation](http://www.danielsilber-baker.com/nature_of_code-w3/)
 * Ella -
-* Grau - [spring sliders](blog.graupuche.info/NoC-week4)
+* Grau - [spring sliders](http://blog.graupuche.info/NoC-week4/)
 * Jinhee - [blog](http://www.jinheeahn.com/2017/03/07/week3-pendulum/)
 * Diana -[Blog] (http://kyungana.com/2017/02/21/week3_gravity/)
 * Manning - 
