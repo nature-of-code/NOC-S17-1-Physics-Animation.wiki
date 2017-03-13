@@ -40,7 +40,7 @@
 * Miao - [attempted fish](http://www.miao-tian.net/2017/03/11/the-attempted-fish/)
 * Pan -[playful text](http://www.panpanstudio.com/2017/03/11/nature-of-code-project/)
 * Jinhee -
-* Grau -
+* Grau - [runner](https://graupuche.github.io/nature%20of%20code/2017/03/13/030.html)
 * Teresa -[Sea World](https://alpha.editor.p5js.org/tianrandesign/sketches/HJDzRdWKx) ,[Blog](http://www.tianrandesign.com/2017/03/01/nature-of-code_final-proposal/)
 * Tong - [WORMHOLE](http://www.xitongxu.com/2017/03/08/wormhole/)
 * Luqian - [World in Grids](http://www.chenluqian.com/2017/03/11/word-in-code/)
