@@ -44,7 +44,7 @@
 * Teresa -[Sea World](https://alpha.editor.p5js.org/tianrandesign/sketches/HJDzRdWKx) ,[Blog](http://www.tianrandesign.com/2017/03/01/nature-of-code_final-proposal/)
 * Tong - [WORMHOLE](http://www.xitongxu.com/2017/03/08/wormhole/)
 * Luqian - [World in Grids](http://www.chenluqian.com/2017/03/11/word-in-code/)
-* Shelley -
+* Shelley -[documentation](http://www.shelleyhu.com/2017/03/13/noc-animation-final/) and [code](https://github.com/shelleyhu123/NOCanimation)
 * Yueping -
 * Anne - [DOMphysics](https://annekgoodfriend.github.io/DOMphysics/)
 * Steven - [Interactive Storybook Games](http://stevenraysimon.com/itp/natureCode.html), [Finished Book](http://stevensimon-portfolio.com/kodi.html)
