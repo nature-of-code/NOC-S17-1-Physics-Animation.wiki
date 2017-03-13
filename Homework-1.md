@@ -60,7 +60,7 @@
 * Anne - [Wandering Button](http://annekgoodfriend.com/category/nature-of-code/)
 * Corbin - [PLEASE PLAY!] (http://stevejr.net/metallica_please_just_play/)
 * Daniel -[documentation](http://www.danielsilber-baker.com/nature-of-code-1-0-the-reality-making-machine/) and [just the thing](http://danielsilber-baker.com/noc_RealityMachine/)
-* Grau -
+* Grau - [cat mosaic](http://blog.graupuche.info/NoC-week2/)
 * Jinhee - [blog](http://www.jinheeahn.com/2017/03/06/week1-random-and-noise-function/)
 * Diana - [Blog](http://kyungana.com/2017/02/01/random-gaussian/)
 * Manning - [Draw me some red silk](https://alpha.editor.p5js.org/horizonqu/sketches/H1vwE-yug)
