@@ -22,7 +22,7 @@
 * Oriana - [Portal blog post] (http://www.orianan.com/2017/03/07/portal/) [Portal p5] (https://alpha.editor.p5js.org/full/H1uFhSscg)
 * Yeseul -
 * Pilar - [Outsourced Identity](http://itp.pilargomezruiz.com/2017/02/23/noc-final-project-idea-outsourced-identity/)
-* Ji Young -
+* Ji Young - [Bounce Bounce Jellabi] (http://www.jiyoungchun.com/2017/02/28/bounce-bounce-jellabi/)
 * Yun - [Tenacious Creature](http://www.seetheunseen.xyz/2017/02/20/tc/), [Source Code](https://github.com/NYUNN/Tenacious-Creature/blob/master/sketch.js)
 * Zhuoxi - [blog post with documentation, slides, and running demo](http://sublime-sense.com/nature-of-code/final-project-interactive-itp-map/540/)
 * Utsav - [Somnolent Listener] (http://www.utsavchadha.com/2017/03/11/somnolent-listener/), [Source Code] (https://github.com/utsavchadha/nature_of_code/tree/master/noc_final)
