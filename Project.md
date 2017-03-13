@@ -31,7 +31,7 @@
 * Daniella -
 
 ### Post your work - Wednesday Section! 
-* Corbin - [World's Greatest Drawing Tool](http://stevejr.net/thisismyparty_FINAL_official/) [World's Greatest graffiti Tool](http://stevejr.net/thisismyparty_FINAL_official%203/) [World's Greatest graffiti Tool, but bigger](http://stevejr.net/thisismyparty_FINAL_officiagraffitil_/)  
+* Corbin - [World's Greatest Drawing Tool](http://stevejr.net/thisismyparty_FINAL_official/) [World's Greatest graffiti Tool](http://stevejr.net/thisismyparty_FINAL_official%203/) [World's Greatest graffiti Tool, but bigger](http://stevejr.net/thisismyparty_FINAL_officiagraffitil_/)  [Documentation for Project!] (https://tinyurl.com/z8d3soh)
 * Manning - [Code](https://alpha.editor.p5js.org/horizonqu/sketches/BkECXjacl) [, Documentation](http://www.manningqu.com/2017/03/11/tails-fails/)
 * Mint - [Trash Cyclone](http://www.worayalab.com/trash-cyclones/), [Code](https://github.com/woraya/trash-cyclone-tango)
 * Diana -[Blog](http://kyungana.com/2017/03/08/alive-poster_final/)
