@@ -35,7 +35,7 @@
 * Manning - [Code](https://alpha.editor.p5js.org/horizonqu/sketches/BkECXjacl) [, Documentation](http://www.manningqu.com/2017/03/11/tails-fails/)
 * Mint - [Trash Cyclone](http://www.worayalab.com/trash-cyclones/), [Code](https://github.com/woraya/trash-cyclone-tango)
 * Diana -[Blog](http://kyungana.com/2017/03/08/alive-poster_final/)
-* Daniel -[the thing](http://danielsilber-baker.com/noc_final/) : [documentation](http://www.danielsilber-baker.com/nature-of-code-final-documentation/)
+* Daniel -[the thing](http://danielsilber-baker.com/noc) : [documentation](http://www.danielsilber-baker.com/nature-of-code-final-documentation/)
 * Paula - [code](https://github.com/pauvic/nature-of-code-final-project) [blog post](http://www.paulaleonvendagar.com/2017/03/11/final-project-underground/)
 * Miao - [attempted fish](http://www.miao-tian.net/2017/03/11/the-attempted-fish/)
 * Pan -[playful text](http://www.panpanstudio.com/2017/03/11/nature-of-code-project/)
