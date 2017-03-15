@@ -75,18 +75,18 @@
 
 ### Post your work - Tuesday Section!
 * Aaron -
-* Ada - [Unicorn Feather] (https://adazhaoblog.wordpress.com/2017/03/12/unicorn-feathers/)
-* Daniella - (http://www.0oda.com/a-certain-chance/)
-* Danni - (https://alpha.editor.p5js.org/dannihuang/sketches/SJ5ob10Px)
+* Ada - [Unicorn Feather](https://adazhaoblog.wordpress.com/2017/03/12/unicorn-feathers/)
+* Daniella - http://www.0oda.com/a-certain-chance/
+* Danni - https://alpha.editor.p5js.org/dannihuang/sketches/SJ5ob10Px
 * Dong Chan - [Random Mosaic](https://alpha.editor.p5js.org/full/B1kvASpPl) - [Code](https://alpha.editor.p5js.org/doulcks/sketches/B1kvASpPl)
-* Ji Young -[Circular Grid] (https://alpha.editor.p5js.org/full/HJJKrulYl)
-* Pilar -[Firefly lovers] (http://itp.pilargomezruiz.com/2017/01/31/w1-firefly-lovers/)
+* Ji Young -[Circular Grid](https://alpha.editor.p5js.org/full/HJJKrulYl)
+* Pilar -[Firefly lovers](http://itp.pilargomezruiz.com/2017/01/31/w1-firefly-lovers/)
 * Michael - [randomWalkerLand](http://alpha.editor.p5js.org/mgs/sketches/r1RhIxvOg)
-* Oriana - (https://alpha.editor.p5js.org/Oriana/sketches/rkTHLQADe)
-* Tiri -[noisy line](http://xxx.tiri.xxx/nature-of-code-week1-noisy-line/) - [noisy line](https://alpha.editor.p5js.org/Tiri/sketches/rkaRgWAwe)
-* Utsav - [Celestial entities] (http://www.utsavchadha.com/2017/02/01/week-1/) - [Comet code] (https://alpha.editor.p5js.org/utsav/sketches/BJFF1ldux), [Galaxy code] (https://alpha.editor.p5js.org/utsav/sketches/HyMef_P_l), [Abyss code] (https://alpha.editor.p5js.org/utsav/sketches/SkMRS_POe)
-* Yun - [3D RandomWalker] (http://seetheunseen.xyz/natureofcode/week1/lines_drawing.html), [Source Code] (https://codepen.io/YUNNN/pen/EZoMqE?editors=0010) - Animation is not showing
+* Oriana - https://alpha.editor.p5js.org/Oriana/sketches/rkTHLQADe
+* Tiri -[noisy line](http://xxx.tiri.xxx/nature-of-code-week1-noisy-line/) - [noisy line(https://alpha.editor.p5js.org/Tiri/sketches/rkaRgWAwe)
+* Utsav - [Celestial entities](http://www.utsavchadha.com/2017/02/01/week-1/) - [Comet code] (https://alpha.editor.p5js.org/utsav/sketches/BJFF1ldux), [Galaxy code](https://alpha.editor.p5js.org/utsav/sketches/HyMef_P_l), [Abyss code](https://alpha.editor.p5js.org/utsav/sketches/SkMRS_POe)
+* Yun - [3D RandomWalker](http://seetheunseen.xyz/natureofcode/week1/lines_drawing.html), [Source Code] (https://codepen.io/YUNNN/pen/EZoMqE?editors=0010) - Animation is not showing
 * Yuqiao -[cross](https://alpha.editor.p5js.org/YuqiaoQin/sketches/BJO0V9awe)
 * Zhuoxi - [Random walker](https://alpha.editor.p5js.org/Zhuoxi/sketches/BJv2rLWjg)
-* Jade - [Flung out of space] (http://alpha.editor.p5js.org/full/Syuhw5awl), [Code] (http://alpha.editor.p5js.org/Jade/sketches/Syuhw5awl)
-* Yeseul - [Different Frequencies] (http://yeseul-itp.tumblr.com/tagged/natureofcode)
+* Jade - [Flung out of space](http://alpha.editor.p5js.org/full/Syuhw5awl), [Code] (http://alpha.editor.p5js.org/Jade/sketches/Syuhw5awl)
+* Yeseul - [Different Frequencies](http://yeseul-itp.tumblr.com/tagged/natureofcode)
