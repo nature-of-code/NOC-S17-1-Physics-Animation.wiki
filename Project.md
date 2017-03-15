@@ -25,7 +25,7 @@
 * Ji Young - [Bounce Bounce Jellabi](http://www.jiyoungchun.com/2017/02/28/bounce-bounce-jellabi/)
 * Yun - [Tenacious Creature](http://www.seetheunseen.xyz/2017/02/20/tc/), [Source Code](https://github.com/NYUNN/Tenacious-Creature/blob/master/sketch.js)
 * Zhuoxi - [blog post with documentation, slides, and running demo](http://sublime-sense.com/nature-of-code/final-project-interactive-itp-map/540/)
-* Utsav - [Somnolent Listener](http://www.utsavchadha.com/2017/03/11/somnolent-listener/), [Source Code] (https://github.com/utsavchadha/nature_of_code/tree/master/noc_final)
+* Utsav - [Somnolent Listener](http://www.utsavchadha.com/2017/03/11/somnolent-listener/), [Source Code](https://github.com/utsavchadha/nature_of_code/tree/master/noc_final)
 * Jamal - [A Research Study](http://jmcitp.tumblr.com/post/158239920623/i-used-daniel-shiffmans-walker-and-mover-examples)
 * Ada - [Wind Everywhere](https://adazhaoblog.wordpress.com/2017/03/06/wind-everywhere/)
 * Daniella -[SMART SKIN](http://www.0oda.com/chromatophoreferrofluid/) [chromatophore+ferrofluid](http://www.0oda.com/smart-skin/)
