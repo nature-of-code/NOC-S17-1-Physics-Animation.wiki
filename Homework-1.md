@@ -58,7 +58,7 @@
 ### Post your work - Wednesday Section!
 * Alex - [That's So Random](http://www.alexfast.net/category/nature-of-code/)
 * Anne - [Wandering Button](http://annekgoodfriend.com/category/nature-of-code/)
-* Corbin - [PLEASE PLAY!] (http://stevejr.net/metallica_please_just_play/)
+* Corbin - [PLEASE PLAY!](http://stevejr.net/metallica_please_just_play/)
 * Daniel -[documentation](http://www.danielsilber-baker.com/nature-of-code-1-0-the-reality-making-machine/) and [just the thing](http://danielsilber-baker.com/noc_RealityMachine/)
 * Grau - [cat mosaic](http://blog.graupuche.info/NoC-week2/)
 * Jinhee - [blog](http://www.jinheeahn.com/2017/03/06/week1-random-and-noise-function/)
@@ -66,7 +66,7 @@
 * Manning - [Draw me some red silk](https://alpha.editor.p5js.org/horizonqu/sketches/H1vwE-yug)
 * Miao -[recreate spiked ball](http://alpha.editor.p5js.org/miaotian/sketches/HkyamkyOx)
 * Pan -[random walker](https://alpha.editor.p5js.org/full/HkBRI1k_x) and[blog](http://www.panpanstudio.com/2017/02/01/week-1-random-walker/)
-* Paula - Images walking [http://www.paulaleonvendagar.com/2017/02/01/just-testing-with-images-that-walk/] (https://alpha.editor.p5js.org/paulaleonvendagar/sketches/HJUW-e1dg)
+* Paula - [Images walking](http://www.paulaleonvendagar.com/2017/02/01/just-testing-with-images-that-walk/) https://alpha.editor.p5js.org/paulaleonvendagar/sketches/HJUW-e1dg
 * Steven - [Homework 1](http://stevenraysimon.com/itp/natureCode.html)
 * Mint - [Code](https://alpha.editor.p5js.org/wboony/sketches/H15_-1J_l), [Blog](https://www.worayalab.com/nature-of-code/)
 * Xinyu (Shelley) -[random walker](http://www.shelleyhu.com/2017/02/01/week-1-random-walker/) and [literally random walker](https://vimeo.com/201361789)
