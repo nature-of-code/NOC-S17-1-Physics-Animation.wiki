@@ -19,7 +19,7 @@
 * Aaron - [Planetarium](http://www.aaronparsekian.com/?cat=22)
 * Dong Chan - [YouTube Link](https://www.youtube.com/watch?v=Xf1-q1vOzGQ)
 * Michael -
-* Oriana - [Portal blog post](http://www.orianan.com/2017/03/07/portal/) [Portal p5] (https://alpha.editor.p5js.org/full/H1uFhSscg)
+* Oriana - [Portal blog post](http://www.orianan.com/2017/03/07/portal/) [Portal p5](https://alpha.editor.p5js.org/full/H1uFhSscg)
 * Yeseul - [Pizza at ITP Simulation](http://yeseul-itp.tumblr.com/post/158432793452/pizza-itp-implementation)
 * Pilar - [Outsourced Identity](http://itp.pilargomezruiz.com/2017/02/23/noc-final-project-idea-outsourced-identity/)
 * Ji Young - [Bounce Bounce Jellabi](http://www.jiyoungchun.com/2017/02/28/bounce-bounce-jellabi/)
