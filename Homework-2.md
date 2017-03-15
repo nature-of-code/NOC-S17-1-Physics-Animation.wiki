@@ -38,9 +38,9 @@
    * Let's say `v` has a magnitude of 5.  `v.setMag(10)` --> a magnitude of 10.  `v.limit(10)` --> a magnitude of 5.  `limit()` only sets the magnitude to that number if it exceeds the value whereas `setMag()` always sets the magnitude to the number.
 
 ### Post your work - Wednesday Section!
-* Alex - [Using the Force] (http://www.alexfast.net/category/nature-of-code/) 
+* Alex - [Using the Force](http://www.alexfast.net/category/nature-of-code/) 
 * Anne - [Button Bounce](https://alpha.editor.p5js.org/AnneKGoodfriend/sketches/H1wZB-r_g), [Click to Grow](https://alpha.editor.p5js.org/AnneKGoodfriend/sketches/rkkaDWHOe), [Many Bouncing Buttons](https://alpha.editor.p5js.org/AnneKGoodfriend/sketches/H1gBXXBOg)
-* Corbin - [click around] (http://stevejr.net/AHOUSEDIVIDED/NOC_homework_week2/index.html)
+* Corbin - [click around](http://stevejr.net/AHOUSEDIVIDED/NOC_homework_week2/index.html)
 * Daniel -[documentation](http://www.danielsilber-baker.com/nature-of-code-hw2/) and [just the thing (needs chrome to use audio input)](https://alpha.editor.p5js.org/full/BkGCT9Xue)
 * Grau - [forces](http://blog.graupuche.info/NoC-week3/)
 * Jinhee - [blog](http://www.jinheeahn.com/2017/03/06/week2-acceleration/)
@@ -62,12 +62,12 @@
 * Daniella - [symmetry](https://alpha.editor.p5js.org/full/ry6ERF87x)
 * Danni - [mesh](https://alpha.editor.p5js.org/dannihuang/sketches/ByLFzzU_x)
 * Dong Chan - 
-* Ji Young - [Black Snakes] (http://alpha.editor.p5js.org/full/Hyv050Idx)
+* Ji Young - [Black Snakes](http://alpha.editor.p5js.org/full/Hyv050Idx)
 * Pilar - [Siamese Deer Squabble](http://itp.pilargomezruiz.com/2017/02/07/siamese-deer-squabble/)
 * Michael - [Wind and Gravity](http://alpha.editor.p5js.org/mgs/sketches/ryBgD8vue)
 * Oriana - [http://alpha.editor.p5js.org/full/Sk3YFeI9x]
 * Tiri - [Firework](http://alpha.editor.p5js.org/Tiri/sketches/rktoOEvux)
-* Utsav - [Moving Mandala](http://www.utsavchadha.com/2017/02/07/moving-mandala/), [code] (https://github.com/utsavchadha/nature_of_code/tree/master/attraction_basic)
-* Yun - [Leaves and Drops] (https://alpha.editor.p5js.org/yunchoi/sketches/ryz0ToIOx)
+* Utsav - [Moving Mandala](http://www.utsavchadha.com/2017/02/07/moving-mandala/), [code](https://github.com/utsavchadha/nature_of_code/tree/master/attraction_basic)
+* Yun - [Leaves and Drops](https://alpha.editor.p5js.org/yunchoi/sketches/ryz0ToIOx)
 * Yuqiao -[star cloud](https://alpha.editor.p5js.org/YuqiaoQin/sketches/SyFaITU_g)
 * Zhuoxi - [Hairdryer and balloons](https://alpha.editor.p5js.org/Zhuoxi/sketches/SyfB6LWsl)
