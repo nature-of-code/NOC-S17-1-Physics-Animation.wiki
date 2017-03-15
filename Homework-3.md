@@ -52,22 +52,22 @@
 
 
 ### Post your work - Wednesday Section! 
-* Alex - [Polar Rex] (http://www.alexfast.net/2017/02/14/polar-rectangles/)
+* Alex - [Polar Rex](http://www.alexfast.net/2017/02/14/polar-rectangles/)
 * Anne - [slider wave](https://alpha.editor.p5js.org/AnneKGoodfriend/sketches/Sk9hmUAOe), [slider flower](https://alpha.editor.p5js.org/AnneKGoodfriend/sketches/SJnngu0ue)
-* Corbin - [sounds spin] (http://stevejr.net/Peace/)
+* Corbin - [sounds spin](http://stevejr.net/Peace/)
 * Daniel - [physics controller](http://danielsilber-baker.com/physicsController/) - [the documentation](http://www.danielsilber-baker.com/nature_of_code-w3/)
 * Ella -
 * Grau - [spring sliders](http://blog.graupuche.info/NoC-week4/)
 * Jinhee - [blog](http://www.jinheeahn.com/2017/03/07/week3-pendulum/)
-* Diana -[Blog] (http://kyungana.com/2017/02/21/week3_gravity/)
+* Diana -[Blog](http://kyungana.com/2017/02/21/week3_gravity/)
 * Manning - 
-* Miao - [Rush Hour] (http://thebookofshaders.com/edit.php?log=170214232751)
-* Pan - [rotation] (http://thebookofshaders.com/edit.php?log=170215045828)
+* Miao - [Rush Hour](http://thebookofshaders.com/edit.php?log=170214232751)
+* Pan - [rotation](http://thebookofshaders.com/edit.php?log=170215045828)
 * Paula - http://www.paulaleonvendagar.com/2017/02/15/back-and-forward/
-* Steven - [Guitar Strings] (http://stevenraysimon.com/itp/natureCode.html)
+* Steven - [Guitar Strings](http://stevenraysimon.com/itp/natureCode.html)
 * Shelley - [Math and Colors](http://www.shelleyhu.com/2017/02/15/week-3-math-and-colors/)
-* Tong - [Mathematical Pattern] (http://www.xitongxu.com/2017/02/15/mathematical-pattern/)
-* Teresa -[Foraging2] (https://alpha.editor.p5js.org/tianrandesign/sketches/HJDzRdWKx)
+* Tong - [Mathematical Pattern](http://www.xitongxu.com/2017/02/15/mathematical-pattern/)
+* Teresa -[Foraging2](https://alpha.editor.p5js.org/tianrandesign/sketches/HJDzRdWKx)
 * Luqian -
 * Yueping - [Homework 3](https://vimeo.com/204185891)
 
@@ -77,13 +77,13 @@
 * Daniella - 
 * Danni -
 * Dong Chan - uploaded to Google drive
-* Ji Young - [Circle] (https://alpha.editor.p5js.org/full/r1ObXEgKl), [Blog Post](http://www.jiyoungchun.com/2017/02/14/nature-of-code-circle/)
+* Ji Young - [Circle](https://alpha.editor.p5js.org/full/r1ObXEgKl), [Blog Post](http://www.jiyoungchun.com/2017/02/14/nature-of-code-circle/)
 * Pilar -[Simple sine wave with squares](http://itp.pilargomezruiz.com/2017/02/14/simple-sine-wave/)
 * Michael - 
 * Oriana - 
 * Tiri - [polar flower](http://alpha.editor.p5js.org/Tiri/sketches/H1c5jFgKx)
-* Utsav - [Polar rose experiment] (http://www.utsavchadha.com/2017/03/04/polar-rose-contraption/), [Link to code] (https://github.com/utsavchadha/nature_of_code/tree/master/oscillators)
-* Yun - [Circular Moving Objects] (http://seetheunseen.xyz/2017/natureofcode/week3/index.html)
+* Utsav - [Polar rose experiment](http://www.utsavchadha.com/2017/03/04/polar-rose-contraption/), [Link to code](https://github.com/utsavchadha/nature_of_code/tree/master/oscillators)
+* Yun - [Circular Moving Objects](http://seetheunseen.xyz/2017/natureofcode/week3/index.html)
 * Yuqiao -
 * Zhuoxi - [Interact with creature with mouse](https://alpha.editor.p5js.org/Zhuoxi/sketches/Hk_s2P-jx)
 * Jade - 
